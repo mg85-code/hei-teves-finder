@@ -27,17 +27,22 @@
   <div id="results"></div>
 
   <section class="block">
-    <details id="stores"><summary data-i18n="stores">Stores and sales</summary><div id="vendors"></div></details>
-    <details id="submit"><summary data-i18n="addp">Send a sale</summary>
+    <section id="stores" class="panel">
+      <h2 data-i18n="stores">Stores and sales</h2>
+      <div id="vendors"></div>
+    </section>
+
+    <section id="submit" class="panel">
+      <h2 data-i18n="addp">Send a sale, flyer or link</h2>
+      <p class="muted" data-i18n="f_intro">Saw a Hei Teves sale we missed? Send it in. Nothing shows on the site until it is checked and approved.</p>
+      <div class="bigkinds" id="kinds" role="tablist">
+        <button type="button" data-k="sale" class="on"><b data-i18n="k_sale">Sale price</b><span data-i18n="ks_sale">One sefer, one price</span></button>
+        <button type="button" data-k="flyer"><b data-i18n="k_flyer">Flyer</b><span data-i18n="ks_flyer">A photo of a sale flyer</span></button>
+        <button type="button" data-k="link"><b data-i18n="k_link">Link</b><span data-i18n="ks_link">A page that lists prices</span></button>
+        <button type="button" data-k="store"><b data-i18n="k_store">Store website</b><span data-i18n="ks_store">A store or school page</span></button>
+        <button type="button" data-k="shots"><b data-i18n="k_shots">Screenshots</b><span data-i18n="ks_shots">Price screenshots</span></button>
+      </div>
       <form id="subform" novalidate>
-        <p class="muted" data-i18n="f_intro">Found a sale? Send it. Nothing shows on the site until it is checked and approved.</p>
-        <div class="seg" id="kinds" role="tablist">
-          <button type="button" data-k="sale" class="on" data-i18n="k_sale">Sale price</button>
-          <button type="button" data-k="store" data-i18n="k_store">Store website</button>
-          <button type="button" data-k="flyer" data-i18n="k_flyer">Flyer</button>
-          <button type="button" data-k="link" data-i18n="k_link">Link</button>
-          <button type="button" data-k="shots" data-i18n="k_shots">Screenshots</button>
-        </div>
         <input type="hidden" name="kind" value="sale">
         <label data-k="sale store flyer shots"><span data-i18n="f_vendor">Store, school or vendor</span><input name="vendor" maxlength="120"></label>
         <label data-k="sale"><span data-i18n="f_sefer">Sefer name</span><input name="sefer" maxlength="160"></label>
@@ -50,11 +55,13 @@
         <button class="primary" type="submit" data-i18n="f_send">Send for review</button>
         <p class="muted" id="subMsg" role="status"></p>
       </form>
-    </details>
-    <details id="how"><summary data-i18n="how">How prices get here</summary>
+    </section>
+
+    <section id="how" class="panel">
+      <h2 data-i18n="how">How prices get here</h2>
       <p class="muted" data-i18n="how1">Every price is copied from the store's own page, catalog or flyer, with the date we saw it. Stores and schools can send their list, and anyone can send a flyer. Nothing shows until it is checked.</p>
       <p class="muted" data-i18n="how2">Prices change. Confirm at checkout. Shipping, tax and pickup differ by store. This site is not run by any store.</p>
-    </details>
+    </section>
   </section>
 </main>
 <footer data-i18n="foot">Hei Teves 5787 · Tuesday, December 15, 2026</footer>
