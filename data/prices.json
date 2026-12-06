@@ -4577,7 +4577,8 @@
    "url": null,
    "status": "dated",
    "when": "Hei Teves (5 Tevet 5787) flyer \"A sefer for every talmid\". Confirm how to order with the school.",
-   "src": "Flyer PDF from the user, Dec 5, 2026"
+   "src": "Flyer PDF from the user, Dec 5, 2026",
+   "unconfirmed": true
   },
   {
    "id": "sk890",

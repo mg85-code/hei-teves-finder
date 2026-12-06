@@ -174,3 +174,4 @@ h1{font-weight:700;font-size:29px}
 [data-theme=night] .primary{color:#14161d}
 .tag{white-space:nowrap;display:inline-block}
 .off{grid-template-columns:minmax(0,1fr) auto auto}.off .sn .tag{display:block;margin:3px 0 0}
+.mutp{color:var(--mut)!important}
