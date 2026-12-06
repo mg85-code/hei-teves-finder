@@ -2,8 +2,9 @@
 
 Compare Hei Teves sefarim sale prices across stores, schools and vendors. Static site, no build step.
 
-- Live: https://mg85-code.github.io/hei-teves-finder/
-- Hosting: GitHub Pages from the `main` branch root. Pushing to `main` publishes.
+- Live: https://heiteves.web.app/ (Firebase Hosting site `heiteves` in project `my-apps-33331`, Spark free plan)
+- Deploy: from the repo root run `npx firebase-tools deploy --only hosting:heiteves --project my-apps-33331` (config in `firebase.json`). Never a bare `firebase deploy`.
+- The old GitHub Pages URL (https://mg85-code.github.io/hei-teves-finder/) serves only `docs/index.html`, which redirects to the new address. Do not put the app in `docs/`.
 
 ## Files
 - `index.html`, `app.js`, `style.css`: the site.

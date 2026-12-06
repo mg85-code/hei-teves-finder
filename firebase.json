@@ -1,0 +1,13 @@
+{
+  "hosting": {
+    "site": "heiteves",
+    "public": ".",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**", "README.md", "integrate.py", "docs/**"],
+    "cleanUrls": true,
+    "headers": [
+      {"source": "/", "headers": [{"key": "Cache-Control", "value": "no-cache"}]},
+      {"source": "/index.html", "headers": [{"key": "Cache-Control", "value": "no-cache"}]},
+      {"source": "/**/*.@(js|json)", "headers": [{"key": "Cache-Control", "value": "no-cache"}]}
+    ]
+  }
+}
