@@ -68,9 +68,10 @@ function render(){
   if(toks.length){const ex=toks.map(t=>t+' '+(ALIAS[t]||''));rows=rows.filter(s=>{const h=norm(s.he+' '+s.en+' '+(s.alt||''));return toks.every((t,i)=>ex[i].split(' ').filter(Boolean).some(x=>h.includes(x)))})}
   if(!toks.length)rows.sort((a,b)=>((offersOf(a.id).length?0:1)-(offersOf(b.id).length?0:1))||a.en.localeCompare(b.en));
   $('#meta').textContent=T().n(rows.length,D.updated);
-  $('#results').innerHTML=rows.length?rows.slice(0,40).map(card).join('')+(rows.length>40?`<p class="empty">${T().more}</p>`:''):`<p class="empty">${T().empty(esc(q))}</p>`;
+  const shown=rows.slice(0,40);const pin=P.get('show')&&D.sefarim.find(s=>s.id===P.get('show'))&&!shown.some(s=>s.id===P.get('show'))?D.sefarim.find(s=>s.id===P.get('show')):null;
+  $('#results').innerHTML=rows.length||pin?(pin?card(pin):'')+shown.map(card).join('')+(rows.length>40?`<p class="empty">${T().more}</p>`:''):`<p class="empty">${T().empty(esc(q))}</p>`;
   document.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{toggle(b.dataset.w)});
-  if(P.get('show')){const e=document.getElementById('i-'+P.get('show'));if(e)e.open=true}
+  if(P.get('show')){const e=document.getElementById('i-'+P.get('show'));if(e){e.open=true;e.scrollIntoView({block:'center'})}}
   fab()}
 function toggle(id){const i=cart.findIndex(c=>c.id===id);if(i>=0)cart.splice(i,1);else cart.push({id,qty:1,vendor:offersOf(id)[0].vendor});save();render();if($('#sheet').classList.contains('open'))sheet()}
 const lineOf=c=>offersOf(c.id).find(o=>o.vendor===c.vendor)||offersOf(c.id)[0];

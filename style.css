@@ -53,7 +53,7 @@ select{font:inherit;font-size:14px;padding:7px 10px;border:1px solid var(--line)
 .muted{color:var(--mut);font-size:14px}
 form{padding-bottom:6px}label{display:block;font-size:13px;color:var(--mut);margin:12px 0}
 form input{display:block;width:100%;margin-top:5px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:16px;background:var(--card);color:var(--ink)}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:520px){.row{grid-template-columns:1fr}}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.row label{margin:12px 0 0}@media(max-width:520px){.row{grid-template-columns:1fr}}
 .primary{background:var(--navy);color:var(--bg);border:0;border-radius:10px;padding:13px 20px;width:100%;font-size:16px;margin-top:6px}
 footer{text-align:center;color:var(--mut);font-size:12px;padding:12px 20px 40px;letter-spacing:.04em}
 .sheet{position:fixed;inset:0;background:#0006;z-index:9;display:none}.sheet.open{display:block}
@@ -175,3 +175,5 @@ h1{font-weight:700;font-size:29px}
 .tag{white-space:nowrap;display:inline-block}
 .off{grid-template-columns:minmax(0,1fr) auto auto}.off .sn .tag{display:block;margin:3px 0 0}
 .mutp{color:var(--mut)!important}
+
+.item{scroll-margin-top:14px}
