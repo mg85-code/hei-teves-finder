@@ -28,17 +28,27 @@
 
   <section class="block">
     <details id="stores"><summary data-i18n="stores">Stores and sales</summary><div id="vendors"></div></details>
-    <details id="submit"><summary data-i18n="addp">Know a price? Add it</summary>
-      <form id="form">
-        <p class="muted" data-i18n="f_intro">Send a sale price with a link or a photo of the flyer. We check it before it shows.</p>
-        <label><span data-i18n="f_vendor">Store, school or vendor</span><input name="vendor" required></label>
-        <label><span data-i18n="f_sefer">Sefer name</span><input name="sefer" required></label>
-        <div class="row"><label><span data-i18n="f_price">Sale price ($)</span><input name="price" type="number" step="0.01" min="0" required></label><label><span data-i18n="f_reg">Regular price ($, optional)</span><input name="regular" type="number" step="0.01" min="0"></label></div>
-        <label><span data-i18n="f_url">Link to the sale or flyer</span><input name="url" type="url" placeholder="https://"></label>
-        <label><span data-i18n="f_note">Dates, pickup or shipping notes</span><input name="note"></label>
-        <label><span data-i18n="f_contact">Your name or contact (optional, not shown)</span><input name="contact"></label>
+    <details id="submit"><summary data-i18n="addp">Send a sale</summary>
+      <form id="subform" novalidate>
+        <p class="muted" data-i18n="f_intro">Found a sale? Send it. Nothing shows on the site until it is checked and approved.</p>
+        <div class="seg" id="kinds" role="tablist">
+          <button type="button" data-k="sale" class="on" data-i18n="k_sale">Sale price</button>
+          <button type="button" data-k="store" data-i18n="k_store">Store website</button>
+          <button type="button" data-k="flyer" data-i18n="k_flyer">Flyer</button>
+          <button type="button" data-k="link" data-i18n="k_link">Link</button>
+          <button type="button" data-k="shots" data-i18n="k_shots">Screenshots</button>
+        </div>
+        <input type="hidden" name="kind" value="sale">
+        <label data-k="sale store flyer shots"><span data-i18n="f_vendor">Store, school or vendor</span><input name="vendor" maxlength="120"></label>
+        <label data-k="sale"><span data-i18n="f_sefer">Sefer name</span><input name="sefer" maxlength="160"></label>
+        <div class="row" data-k="sale"><label><span data-i18n="f_price">Sale price ($)</span><input name="price" type="number" inputmode="decimal" step="0.01" min="0"></label><label><span data-i18n="f_reg">Regular price ($, optional)</span><input name="regular" type="number" inputmode="decimal" step="0.01" min="0"></label></div>
+        <label data-k="sale store flyer link shots"><span data-i18n="f_url">Link to the sale, store or flyer</span><input name="url" type="url" placeholder="https://" maxlength="300"></label>
+        <label data-k="flyer shots"><span data-i18n="f_files">Photos or screenshots (up to 3)</span><input name="files" id="files" type="file" accept="image/*" multiple></label>
+        <div class="thumbs" id="thumbs"></div>
+        <label data-k="sale store flyer link shots"><span data-i18n="f_note">Dates, pickup or shipping notes</span><input name="note" maxlength="300"></label>
+        <label data-k="sale store flyer link shots"><span data-i18n="f_contact">Your name or contact (optional, not shown)</span><input name="contact" maxlength="120"></label>
         <button class="primary" type="submit" data-i18n="f_send">Send for review</button>
-        <p class="muted" id="formmsg" role="status"></p>
+        <p class="muted" id="subMsg" role="status"></p>
       </form>
     </details>
     <details id="how"><summary data-i18n="how">How prices get here</summary>
@@ -50,6 +60,7 @@
 <footer data-i18n="foot">Hei Teves 5787 · Tuesday, December 15, 2026</footer>
 <div class="sheet" id="sheet"><div class="in" id="sheetin"></div></div>
 <script src="app.js"></script>
+<script src="submit.js"></script>
 <script src="integrations.js"></script>
 <script src="feedback.js"></script>
 </body></html>

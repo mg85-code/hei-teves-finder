@@ -1198,6 +1198,522 @@
    "he": "",
    "en": "Leather Tzedakah Bag",
    "cat": "Gifts & pushkas"
+  },
+  {
+   "id": "v1",
+   "en": "Likkutei Sichos Set – Regular (41 Vol.)",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v2",
+   "en": "Likkutei Sichos – Moadim – Set (13 Vol.)",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v3",
+   "en": "Likkutei Sichos Parshiyos – Large – Set",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v4",
+   "en": "Likkutei Sichos in English – Set (10 Vol.)",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v5",
+   "en": "Sefer Hasichos 5747-5752 – Set",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v6",
+   "en": "Sefer Hasichos 5751-5752 – Set",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v7",
+   "en": "Chidushim Ubiurim – Geulah U’Moshiach",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v8",
+   "en": "Sefer Hasichos 5751-5752 – Pocket Edition – Set",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v9",
+   "en": "Besuras Hageulah",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v10",
+   "en": "Besuras Hageulah – Pocket Edition",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v11",
+   "en": "Sefer Hama’amorim – Melukat – Set",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v12",
+   "en": "Sefer Hamaamorim Bosi Legani (2 Vol.)",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v13",
+   "en": "Sefer Hama’amorim Melukat – Menukad – Set",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v14",
+   "en": "Sefer Hama’amorim – Melukat B’inyonei Geulah U’Mashiach – Menukad",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v15",
+   "en": "Sefer Hama’amorim – Melukat – Single Volumes",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v16",
+   "en": "Biurim L’Pirkei Avos (2 Vol.)",
+   "he": "",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "v17",
+   "en": "Hilchos Beis Habchira LehaRambam – Im Chidushim U’biurim",
+   "he": "",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "v18",
+   "en": "Megillas Esther – with the Rebbe’s Commentary",
+   "he": "",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "v19",
+   "en": "Sharei Limud Hachasidus",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v20",
+   "en": "Shidduchim V’nisiun Set (3 Vol.)",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v21",
+   "en": "Tehillim – Tehillas Menachem",
+   "he": "",
+   "cat": "Siddur & Tehillim"
+  },
+  {
+   "id": "v22",
+   "en": "The Rebbe’s Haggadah – Haggadah Shel Pesach Im Likkutei Ta’amim U’Minhagim",
+   "he": "",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "v23",
+   "en": "Besuras Hageulah – English",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v24",
+   "en": "Haggadah For Pesach",
+   "he": "",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "v25",
+   "en": "Letters from the Rebbe",
+   "he": "",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "v26",
+   "en": "Likkutei Sichos – Moadim – Lag B’omer",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v27",
+   "en": "Likkutei Sichos – Moadim – Pesach Sheni",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v28",
+   "en": "Likkutei Sichos – Moadim – Sefiras Ha’omer",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v29",
+   "en": "Likkutei Sichos – Moadim – 4 Parshiyos (2 Vol.)",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v30",
+   "en": "Likkutei Sichos – Moadim – Chanukah (3 Vol.)",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v31",
+   "en": "Igros Kodesh – Vol. 42",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v32",
+   "en": "Igros Kodesh – Vol. 41",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v33",
+   "en": "Igros Kodesh – Vol. 39",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v34",
+   "en": "Igros Kodesh – Vol. 40",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v35",
+   "en": "Igros Kodesh – Vol. 38",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v36",
+   "en": "Igros Kodesh – Vol. 37",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v37",
+   "en": "Igros Kodesh – Vol. 36",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v38",
+   "en": "Igros Kodesh – Vol. 35",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v39",
+   "en": "Igros Kodesh – Vol. 34",
+   "he": "",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v40",
+   "en": "Likkutei Sichos Vol. 6",
+   "he": "לקוטי שיחות חלק ו",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v41",
+   "en": "Likkutei Sichos Vol. 7",
+   "he": "לקוטי שיחות חלק ז",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v42",
+   "en": "Likkutei Sichos Vol. 8",
+   "he": "לקוטי שיחות חלק ח",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v43",
+   "en": "Likkutei Sichos Vol. 9",
+   "he": "לקוטי שיחות חלק ט",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v44",
+   "en": "Likkutei Sichos Vol. 10",
+   "he": "לקוטי שיחות חלק י",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v45",
+   "en": "Likkutei Sichos Vol. 11",
+   "he": "לקוטי שיחות חלק יא",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v46",
+   "en": "Likkutei Sichos Vol. 12",
+   "he": "לקוטי שיחות חלק יב",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v47",
+   "en": "Likkutei Sichos Vol. 13",
+   "he": "לקוטי שיחות חלק יג",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v48",
+   "en": "Likkutei Sichos Vol. 14",
+   "he": "לקוטי שיחות חלק יד",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v49",
+   "en": "Likkutei Sichos Vol. 15",
+   "he": "לקוטי שיחות חלק טו",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v50",
+   "en": "Likkutei Sichos Vol. 16",
+   "he": "לקוטי שיחות חלק טז",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v51",
+   "en": "Likkutei Sichos Vol. 17",
+   "he": "לקוטי שיחות חלק יז",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v52",
+   "en": "Likkutei Sichos Vol. 18",
+   "he": "לקוטי שיחות חלק יח",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v53",
+   "en": "Likkutei Sichos Vol. 19",
+   "he": "לקוטי שיחות חלק יט",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v54",
+   "en": "Likkutei Sichos Vol. 20",
+   "he": "לקוטי שיחות חלק כ",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v55",
+   "en": "Likkutei Sichos Vol. 21",
+   "he": "לקוטי שיחות חלק כא",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v56",
+   "en": "Likkutei Sichos Vol. 22",
+   "he": "לקוטי שיחות חלק כב",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v57",
+   "en": "Likkutei Sichos Vol. 23",
+   "he": "לקוטי שיחות חלק כג",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v58",
+   "en": "Likkutei Sichos Vol. 24",
+   "he": "לקוטי שיחות חלק כד",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v59",
+   "en": "Likkutei Sichos Vol. 25",
+   "he": "לקוטי שיחות חלק כה",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v60",
+   "en": "Likkutei Sichos Vol. 26",
+   "he": "לקוטי שיחות חלק כו",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v61",
+   "en": "Likkutei Sichos Vol. 27",
+   "he": "לקוטי שיחות חלק כז",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v62",
+   "en": "Likkutei Sichos Vol. 28",
+   "he": "לקוטי שיחות חלק כח",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v63",
+   "en": "Likkutei Sichos Vol. 29",
+   "he": "לקוטי שיחות חלק כט",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v64",
+   "en": "Likkutei Sichos Vol. 30",
+   "he": "לקוטי שיחות חלק ל",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v65",
+   "en": "Likkutei Sichos Vol. 31",
+   "he": "לקוטי שיחות חלק לא",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v66",
+   "en": "Likkutei Sichos Vol. 32",
+   "he": "לקוטי שיחות חלק לב",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v67",
+   "en": "Likkutei Sichos Vol. 33",
+   "he": "לקוטי שיחות חלק לג",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v68",
+   "en": "Likkutei Sichos Vol. 34",
+   "he": "לקוטי שיחות חלק לד",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v69",
+   "en": "Likkutei Sichos Vol. 35",
+   "he": "לקוטי שיחות חלק לה",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v70",
+   "en": "Likkutei Sichos Vol. 36",
+   "he": "לקוטי שיחות חלק לו",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v71",
+   "en": "Likkutei Sichos Vol. 37",
+   "he": "לקוטי שיחות חלק לז",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v72",
+   "en": "Likkutei Sichos Vol. 38",
+   "he": "לקוטי שיחות חלק לח",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v73",
+   "en": "Likkutei Sichos Vol. 39",
+   "he": "לקוטי שיחות חלק טל",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v74",
+   "en": "Igros Kodesh – Vol 24-40",
+   "he": "אגרות קודש כרכים כד־מ",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v75",
+   "en": "Igros Kodesh – Vol. 31",
+   "he": "אגרות קודש כרך לא",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v76",
+   "en": "Igros Kodesh – Vol. 32",
+   "he": "אגרות קודש כרך לב",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v77",
+   "en": "Igros Kodesh – Vol. 33",
+   "he": "אגרות קודש כרך לג",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v78",
+   "en": "Likkutei Sichos – Moadim – Sukkos",
+   "he": "לקוטי שיחות – מועדים – סוכות",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v79",
+   "en": "Likkutei Sichos – Moadim – Shmini Atzeres & Simchas Torah",
+   "he": "לקוטי שיחות – מועדים – שמיני עצרת ושמחת תורה",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v80",
+   "en": "Likkutei Sichos – Moadim – Adar, Purim 3 Vol.",
+   "he": "לקוטי שיחות – מועדים – אדר, פורים",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v81",
+   "en": "Likkutei Sichos Vol. 40 (2 Vol.)",
+   "he": "לקוטי שיחות חלק מ (ב”כ)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v82",
+   "en": "Likkutei Sichos Vol. 1",
+   "he": "לקוטי שיחות חלק א",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v83",
+   "en": "Likkutei Sichos Vol. 2",
+   "he": "לקוטי שיחות חלק ב",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v84",
+   "en": "Likkutei Sichos Vol. 3",
+   "he": "לקוטי שיחות חלק ג",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v85",
+   "en": "Likkutei Sichos Vol. 4",
+   "he": "לקוטי שיחות חלק ד",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "v86",
+   "en": "Likkutei Sichos Vol. 5",
+   "he": "לקוטי שיחות חלק ה",
+   "cat": "Chassidus & the Rebbe"
   }
  ],
  "offers": [
@@ -2983,6 +3499,883 @@
    "asOf": "2026-12-05",
    "note": "Catalog #113. In the printed catalog but not in the school page's item list on Dec 5. Sale closed, reference price.",
    "srcLabel": "catalog PDF"
+  },
+  {
+   "sefer": "v1",
+   "vendor": "vaad",
+   "price": 315.0,
+   "regular": 530.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org",
+   "unit": "set"
+  },
+  {
+   "sefer": "v2",
+   "vendor": "vaad",
+   "price": 130.0,
+   "regular": 200.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org",
+   "unit": "set"
+  },
+  {
+   "sefer": "v3",
+   "vendor": "vaad",
+   "price": 315.0,
+   "regular": 530.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org",
+   "unit": "set"
+  },
+  {
+   "sefer": "v4",
+   "vendor": "vaad",
+   "price": 90.0,
+   "regular": 100.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org",
+   "unit": "set"
+  },
+  {
+   "sefer": "v5",
+   "vendor": "vaad",
+   "price": 135.0,
+   "regular": 200.0,
+   "url": "https://www.esicha.org/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org",
+   "unit": "set"
+  },
+  {
+   "sefer": "v6",
+   "vendor": "vaad",
+   "price": 36.0,
+   "regular": 40.0,
+   "url": "https://www.esicha.org/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org",
+   "unit": "set"
+  },
+  {
+   "sefer": "v7",
+   "vendor": "vaad",
+   "price": 18.0,
+   "regular": 28.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v8",
+   "vendor": "vaad",
+   "price": 25.0,
+   "regular": 35.0,
+   "url": "https://www.esicha.org/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org",
+   "unit": "set"
+  },
+  {
+   "sefer": "v9",
+   "vendor": "vaad",
+   "price": 10.0,
+   "regular": 14.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v10",
+   "vendor": "vaad",
+   "price": 6.0,
+   "regular": 8.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v11",
+   "vendor": "vaad",
+   "price": 62.0,
+   "regular": 80.0,
+   "url": "https://www.esicha.org/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org",
+   "unit": "set"
+  },
+  {
+   "sefer": "v12",
+   "vendor": "vaad",
+   "price": 28.0,
+   "regular": 36.0,
+   "url": "https://www.esicha.org/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org",
+   "unit": "set"
+  },
+  {
+   "sefer": "v13",
+   "vendor": "vaad",
+   "price": 75.0,
+   "regular": 100.0,
+   "url": "https://www.esicha.org/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org",
+   "unit": "set"
+  },
+  {
+   "sefer": "v14",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v15",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 20.0,
+   "url": "https://www.esicha.org/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org",
+   "unit": "vol"
+  },
+  {
+   "sefer": "v16",
+   "vendor": "vaad",
+   "price": 25.0,
+   "regular": 35.0,
+   "url": "https://www.esicha.org/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org",
+   "unit": "set"
+  },
+  {
+   "sefer": "v17",
+   "vendor": "vaad",
+   "price": 18.0,
+   "regular": 30.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v18",
+   "vendor": "vaad",
+   "price": 18.0,
+   "regular": 25.0,
+   "url": "https://www.esicha.org/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v19",
+   "vendor": "vaad",
+   "price": 15.0,
+   "regular": 19.0,
+   "url": "https://www.esicha.org/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v20",
+   "vendor": "vaad",
+   "price": 45.0,
+   "regular": 75.0,
+   "url": "https://www.esicha.org/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org",
+   "unit": "set"
+  },
+  {
+   "sefer": "v21",
+   "vendor": "vaad",
+   "price": 18.0,
+   "regular": 30.0,
+   "url": "https://www.esicha.org/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v22",
+   "vendor": "vaad",
+   "price": 4.0,
+   "regular": 7.0,
+   "url": "https://www.esicha.org/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v23",
+   "vendor": "vaad",
+   "price": 10.0,
+   "regular": 14.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v24",
+   "vendor": "vaad",
+   "price": 10.0,
+   "regular": 14.0,
+   "url": "https://www.esicha.org/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v25",
+   "vendor": "vaad",
+   "price": 15.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v26",
+   "vendor": "vaad",
+   "price": 15.0,
+   "regular": 20.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v27",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 20.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v28",
+   "vendor": "vaad",
+   "price": 15.0,
+   "regular": 20.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v29",
+   "vendor": "vaad",
+   "price": 25.0,
+   "regular": 30.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org",
+   "unit": "set"
+  },
+  {
+   "sefer": "v30",
+   "vendor": "vaad",
+   "price": 30.0,
+   "regular": 45.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org",
+   "unit": "set"
+  },
+  {
+   "sefer": "v31",
+   "vendor": "vaad",
+   "price": 18.0,
+   "regular": 25.0,
+   "url": "https://www.esicha.org/product-category/seforim/igros-kodesh/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v32",
+   "vendor": "vaad",
+   "price": 18.0,
+   "regular": 25.0,
+   "url": "https://www.esicha.org/product-category/seforim/igros-kodesh/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v33",
+   "vendor": "vaad",
+   "price": 18.0,
+   "regular": 25.0,
+   "url": "https://www.esicha.org/product-category/seforim/igros-kodesh/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v34",
+   "vendor": "vaad",
+   "price": 18.0,
+   "regular": 25.0,
+   "url": "https://www.esicha.org/product-category/seforim/igros-kodesh/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v35",
+   "vendor": "vaad",
+   "price": 17.0,
+   "regular": 25.0,
+   "url": "https://www.esicha.org/product-category/seforim/igros-kodesh/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v36",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 25.0,
+   "url": "https://www.esicha.org/product-category/seforim/igros-kodesh/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v37",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 25.0,
+   "url": "https://www.esicha.org/product-category/seforim/igros-kodesh/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v38",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 25.0,
+   "url": "https://www.esicha.org/product-category/seforim/igros-kodesh/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v39",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 25.0,
+   "url": "https://www.esicha.org/product-category/seforim/igros-kodesh/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v40",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v41",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v42",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v43",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v44",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v45",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v46",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v47",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v48",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v49",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v50",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v51",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v52",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v53",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v54",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v55",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v56",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v57",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v58",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v59",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v60",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v61",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v62",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v63",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v64",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v65",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v66",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v67",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v68",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v69",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v70",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v71",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v72",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v73",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v74",
+   "vendor": "vaad",
+   "price": 215.0,
+   "regular": 280.0,
+   "url": "https://www.esicha.org/product-category/seforim/igros-kodesh/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org",
+   "unit": "set"
+  },
+  {
+   "sefer": "v75",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 25.0,
+   "url": "https://www.esicha.org/product-category/seforim/igros-kodesh/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v76",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 25.0,
+   "url": "https://www.esicha.org/product-category/seforim/igros-kodesh/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v77",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 25.0,
+   "url": "https://www.esicha.org/product-category/seforim/igros-kodesh/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v78",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 20.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v79",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 20.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v80",
+   "vendor": "vaad",
+   "price": 30.0,
+   "regular": 45.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org",
+   "unit": "set"
+  },
+  {
+   "sefer": "v81",
+   "vendor": "vaad",
+   "price": 25.0,
+   "regular": 35.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v82",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v83",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v84",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v85",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
+  },
+  {
+   "sefer": "v86",
+   "vendor": "vaad",
+   "price": 16.0,
+   "regular": 18.0,
+   "url": "https://www.esicha.org/product-category/seforim/sichos/",
+   "asOf": "2026-12-05",
+   "note": "Online price Dec 5. 2026 sale not announced yet.",
+   "srcLabel": "esicha.org"
   }
  ],
  "vendors": [
@@ -3018,6 +4411,16 @@
    "when": "Hei Teves price, 200 sets only.",
    "src": "https://collive.com/this-hei-teves-sichos-kodesh-for-just-890/",
    "pickup": "Pick-up in Crown Heights is included in the price. Shipping in the US is $150. Pick-up in Kfar Chabad, Israel is $150."
+  },
+  {
+   "id": "vaad",
+   "name": "Vaad L’hafotzas Sichos",
+   "type": "Publisher",
+   "area": "Crown Heights and online",
+   "url": "https://www.esicha.org/",
+   "status": "listed",
+   "when": "Sale prices (with the regular price crossed out) are shown on the Vaad’s own online store, esicha.org, as of Dec 5, 2026. We did not find a 2026 Hei Teves sale announcement on the site yet, so these may be last year’s sale prices still showing. Confirm at checkout. Pickup and delivery for 2026 are not confirmed.",
+   "src": "https://www.esicha.org/ product pages, read Dec 5, 2026"
   },
   {
    "id": "nyack",

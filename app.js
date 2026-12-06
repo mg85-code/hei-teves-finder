@@ -1,30 +1,30 @@
-const CONFIG={submitEndpoint:null}; // set to the review inbox when deployed
+window.HF_FB={key:'AIzaSyBOGMesB7arLJa3SxAsqnMeVs1LjyZmBsI',db:'projects/my-apps-33331/databases/(default)/documents'};
 const $=s=>document.querySelector(s);const P=new URLSearchParams(location.search);let D,cat=new URLSearchParams(location.search).get('cat')||'All',q=P.get('q')||'';
-const I18={en:{h1:'Find the lowest price<br>for any sefer',ph:'Search a sefer, English or Hebrew',list:'My list',share:'Share',stores:'Stores and sales',addp:'Know a price? Add it',how:'How prices get here',
- f_intro:'Send a sale price with a link or a photo of the flyer. We check it before it shows.',f_vendor:'Store, school or vendor',f_sefer:'Sefer name',f_price:'Sale price ($)',f_reg:'Regular price ($, optional)',f_url:'Link to the sale or flyer',f_note:'Dates, pickup or shipping notes',f_contact:'Your name or contact (optional, not shown)',f_send:'Send for review',
+const I18={en:{h1:'Find the lowest price<br>for any sefer',ph:'Search a sefer, English or Hebrew',list:'My list',share:'Share',stores:'Stores and sales',how:'How prices get here',
+ f_intro:'Found a sale? Send it. Nothing shows on the site until it is checked and approved.',k_sale:'Sale price',k_store:'Store website',k_flyer:'Flyer',k_link:'Link',k_shots:'Screenshots',f_files:'Photos or screenshots (up to 3)',addp:'Send a sale',s_need:'Fill in the missing fields.',s_sending:'Sending…',s_ok:'Thank you. We will check it before it goes live.',s_fail:'Could not send. Try again.',s_pdf:'Please send photos or screenshots, not a PDF. For a PDF, send its link.',s_big:'That image is too big. Try a smaller photo.',addlink:'Send it in',f_vendor:'Store, school or vendor',f_sefer:'Sefer name',f_price:'Sale price ($)',f_reg:'Regular price ($, optional)',f_url:'Link to the sale, store or flyer',f_note:'Dates, pickup or shipping notes',f_contact:'Your name or contact (optional, not shown)',f_send:'Send for review',
  how1:"Every price is copied from the store's own page, catalog or flyer, with the date we saw it. Stores and schools can send their list, and anyone can send a flyer. Nothing shows until it is checked.",how2:'Prices change. Confirm at checkout. Shipping, tax and pickup differ by store. This site is not run by any store.',foot:'Hei Teves 5787 · Tuesday, December 15, 2026',
  all:'All categories',sets:'Sets and bundles',day:'Day',auto:'Auto',night:'Night',n:(n,d)=>`${n} sefarim · prices checked ${d}`,
  add:'Add to my list',on:'On my list',closed:'Sale closed',closedref:'Sale closed. Reference only.',lowof:n=>'lowest of '+n,one:'1 store',pervol:'per volume',perset:'per set',low:'Lowest',lowall:'Lowest for all',notat:'Not listed at: ',photo:'Photo: ',off:p=>p+'% off',
- dropped:'Price dropped',was:(p,d)=>`was ${p} on ${d}`,pickup:'Pickup: ',empty:q=>`No price yet for “${q}”.<br>Add one below if you saw it.`,more:'Showing 40. Type to narrow it down.',
+ dropped:'Price dropped',was:(p,d)=>`was ${p} on ${d}`,pickup:'Pickup: ',empty:q=>`No price yet for “${q}”.<br><a href="#submit" data-open="1">Saw a sale? Send it in.</a>`,more:'Showing 40. Type to narrow it down.',
  lt:'My list',tot:'Totals are item prices only. Shipping, tax and pickup terms are set by each store.',combined:'Combined total',cheap:'Best deal for my list',allbest:'Every item is at its lowest price we have.',lowtip:(a,b)=>`Choosing the lowest price for every item would total ${a}, saving ${b}.`,
  copy:'Copy my list',clear:'Clear list',close:'Close',emptyl:'Your list is empty. Tap “Add to my list” on any sefer.',copied:'Copied',pic:'Share as picture',
  one1:(s,t,d,n)=>`${s} has all ${n} items for ${t}. That is one order from one store`+(d>0.005?`, ${d} more than the lowest price for each.`:', the same total as the lowest price for each.'),useone:s=>`Use ${s} for everything`,
- sd:{live:'Sale live',dated:'Date set',watch:'Not announced',closed:'Closed'},closesin:n=>n<=0?'Closes today':n===1?'Closes tomorrow':`Closes in ${n} days`,evin:n=>n<=0?'Sale is today':n===1?'Sale is tomorrow':`Sale in ${n} days`,
+ sd:{listed:'Prices listed',live:'Sale live',dated:'Date set',watch:'Not announced',closed:'Closed'},closesin:n=>n<=0?'Closes today':n===1?'Closes tomorrow':`Closes in ${n} days`,evin:n=>n<=0?'Sale is today':n===1?'Sale is tomorrow':`Sale in ${n} days`,
  days:n=>n>1?`${n} days to Hei Teves · Tue, Dec 15`:n===1?'Hei Teves is tomorrow':n===0?'Hei Teves is today':'Hei Teves 5787 has passed',
  cats:{},pt:'Share my list',psave:'Share or save',pclose:'Back',ptitle:'My Hei Teves list',pfoot:'Before shipping and tax. Hei Teves Finder',pcomb:'Total',linkcp:'Link copied',submitprev:'Preview only: submissions open when the site goes live.',thanks:'Thank you. We will check it and add it.',fail:'Could not send. Try again.',
  mm:'Mode'},
-he:{h1:'מצאו את המחיר הזול ביותר<br>לכל ספר',ph:'חפשו ספר, באנגלית או בעברית',list:'הרשימה שלי',share:'שיתוף',stores:'חנויות ומכירות',addp:'יודעים מחיר? הוסיפו',how:'מאיפה המחירים',
- f_intro:'שלחו מחיר מבצע עם קישור או תמונה של המודעה. אנחנו בודקים לפני שזה מופיע.',f_vendor:'חנות, מוסד או ספק',f_sefer:'שם הספר',f_price:'מחיר מבצע ($)',f_reg:'מחיר רגיל ($, לא חובה)',f_url:'קישור למבצע או למודעה',f_note:'תאריכים, איסוף או משלוח',f_contact:'השם או הפרטים שלכם (לא חובה, לא מוצג)',f_send:'שליחה לבדיקה',
+he:{h1:'מצאו את המחיר הזול ביותר<br>לכל ספר',ph:'חפשו ספר, באנגלית או בעברית',list:'הרשימה שלי',share:'שיתוף',stores:'חנויות ומכירות',how:'מאיפה המחירים',
+ f_intro:'מצאתם מבצע? שלחו אותו. שום דבר לא מופיע באתר עד שנבדק ומאושר.',k_sale:'מחיר מבצע',k_store:'אתר חנות',k_flyer:'מודעה',k_link:'קישור',k_shots:'צילומי מסך',f_files:'תמונות או צילומי מסך (עד 3)',addp:'שלחו מבצע',s_need:'יש למלא את השדות החסרים.',s_sending:'שולח…',s_ok:'תודה. נבדוק לפני שזה עולה.',s_fail:'השליחה נכשלה. נסו שוב.',s_pdf:'נא לשלוח תמונות או צילומי מסך ולא PDF. ל־PDF שלחו קישור.',s_big:'התמונה גדולה מדי. נסו תמונה קטנה יותר.',addlink:'שלחו',f_vendor:'חנות, מוסד או ספק',f_sefer:'שם הספר',f_price:'מחיר מבצע ($)',f_reg:'מחיר רגיל ($, לא חובה)',f_url:'קישור למבצע, לחנות או למודעה',f_note:'תאריכים, איסוף או משלוח',f_contact:'השם או הפרטים שלכם (לא חובה, לא מוצג)',f_send:'שליחה לבדיקה',
  how1:'כל מחיר מועתק מהאתר, הקטלוג או המודעה של החנות עצמה, עם התאריך שבו ראינו אותו. חנויות ומוסדות יכולים לשלוח את הרשימה שלהם, וכל אחד יכול לשלוח מודעה. שום דבר לא מופיע עד שנבדק.',how2:'מחירים משתנים. בדקו בקופה. משלוח, מס ואיסוף שונים בכל חנות. האתר אינו מופעל על ידי אף חנות.',foot:'הי תבת תשפ״ז · יום שלישי, 15 בדצמבר 2026',
  all:'כל הקטגוריות',sets:'סטים וחבילות',day:'יום',auto:'אוטו',night:'לילה',n:(n,d)=>`${n} ספרים · מחירים נבדקו ב־${d}`,
  add:'הוסיפו לרשימה',on:'ברשימה',closed:'המכירה נסגרה',closedref:'המכירה נסגרה. להשוואה בלבד.',lowof:n=>'הזול מבין '+n,one:'חנות אחת',pervol:'לכרך',perset:'לסט',low:'הזול ביותר',lowall:'הזול ביותר לכולם',notat:'לא מופיע ב: ',photo:'תמונה: ',off:p=>p+'% הנחה',
- dropped:'המחיר ירד',was:(p,d)=>`היה ${p} ב־${d}`,pickup:'איסוף: ',empty:q=>`אין עדיין מחיר ל“${q}”.<br>אפשר להוסיף למטה אם ראיתם.`,more:'מוצגים 40. הקלידו כדי לצמצם.',
+ dropped:'המחיר ירד',was:(p,d)=>`היה ${p} ב־${d}`,pickup:'איסוף: ',empty:q=>`אין עדיין מחיר ל“${q}”.<br><a href="#submit" data-open="1">ראיתם מבצע? שלחו אותו.</a>`,more:'מוצגים 40. הקלידו כדי לצמצם.',
  lt:'הרשימה שלי',tot:'הסכומים הם מחירי הספרים בלבד. משלוח, מס ואיסוף נקבעים על ידי כל חנות.',combined:'סכום כולל',cheap:'המחיר הכי משתלם לרשימה',allbest:'כל ספר במחיר הנמוך ביותר שיש לנו.',lowtip:(a,b)=>`בחירת המחיר הנמוך לכל ספר תסתכם ב־${a}, חיסכון של ${b}.`,
  copy:'העתקת הרשימה',clear:'ניקוי',close:'סגירה',emptyl:'הרשימה ריקה. לחצו “הוסיפו לרשימה” על כל ספר.',copied:'הועתק',pic:'שיתוף כתמונה',
  one1:(s,t,d,n)=>`ב${s} יש את כל ${n} הספרים ב־${t}. זו הזמנה אחת מחנות אחת`+(d>0.005?`, ${d} יותר מהמחיר הנמוך לכל ספר.`:', אותו סכום כמו המחיר הנמוך לכל ספר.'),useone:s=>`כל הספרים מ${s}`,
- sd:{live:'המכירה פעילה',dated:'יש תאריך',watch:'לא הוכרז',closed:'סגור'},closesin:n=>n<=0?'נסגר היום':n===1?'נסגר מחר':`נסגר בעוד ${n} ימים`,evin:n=>n<=0?'המכירה היום':n===1?'המכירה מחר':`המכירה בעוד ${n} ימים`,
+ sd:{listed:'מחירים באתר',live:'המכירה פעילה',dated:'יש תאריך',watch:'לא הוכרז',closed:'סגור'},closesin:n=>n<=0?'נסגר היום':n===1?'נסגר מחר':`נסגר בעוד ${n} ימים`,evin:n=>n<=0?'המכירה היום':n===1?'המכירה מחר':`המכירה בעוד ${n} ימים`,
  days:n=>n>1?`עוד ${n} ימים להי תבת · יום ג׳, 15 בדצמבר`:n===1?'הי תבת מחר':n===0?'הי תבת היום':'הי תבת תשפ״ז עבר',
- cats:{'Chassidus & the Rebbe':'חסידות והרבי','Torah & Halacha':'תורה והלכה','English & biographies':'אנגלית וביוגרפיות','Siddur & Tehillim':'סידור ותהילים','Gifts & pushkas':'מתנות ופושקעס'},pt:'שיתוף הרשימה',psave:'שיתוף או שמירה',pclose:'חזרה',ptitle:'רשימת הי תבת שלי',pfoot:'לפני משלוח ומס. Hei Teves Finder',pcomb:'סה״כ',linkcp:'הקישור הועתק',submitprev:'תצוגה מקדימה: שליחת מחירים תיפתח כשהאתר יעלה.',thanks:'תודה. נבדוק ונוסיף.',fail:'השליחה נכשלה. נסו שוב.',
+ cats:{'More':'עוד','Chassidus & the Rebbe':'חסידות והרבי','Torah & Halacha':'תורה והלכה','English & biographies':'אנגלית וביוגרפיות','Siddur & Tehillim':'סידור ותהילים','Gifts & pushkas':'מתנות ופושקעס'},pt:'שיתוף הרשימה',psave:'שיתוף או שמירה',pclose:'חזרה',ptitle:'רשימת הי תבת שלי',pfoot:'לפני משלוח ומס. Hei Teves Finder',pcomb:'סה״כ',linkcp:'הקישור הועתק',submitprev:'תצוגה מקדימה: שליחת מחירים תיפתח כשהאתר יעלה.',thanks:'תודה. נבדוק ונוסיף.',fail:'השליחה נכשלה. נסו שוב.',
  mm:'מצב'}};
 let lang=P.get('lang')||localStorage.hf_lang||'en';const T=()=>I18[lang];
 const norm=s=>(s||'').toLowerCase().replace(/[\u0591-\u05C7]/g,'').replace(/["'״׳’`.,()\-–]/g,' ').replace(/\s+/g,' ').trim();
@@ -46,7 +46,7 @@ const inCart=id=>cart.find(c=>c.id===id);
 const nameOf=s=>lang==='he'&&s.he?s.he:s.en;
 const name2=s=>lang==='he'?(s.he?s.en:''):s.he;
 const catName=c=>(T().cats||{})[c]||c;
-function pic(s){return s.img?`<div class="pic"><img src="${s.img}" alt="${esc(s.en)}" loading="lazy" onerror="this.parentNode.textContent='·'"></div>`:`<div class="pic">·</div>`}
+function pic(s){return s.img?`<div class="pic zoomable" data-s="${s.id}"><img src="${s.img}" alt="${esc(s.en)}" loading="lazy" onerror="this.parentNode.textContent='·'"></div>`:`<div class="pic">·</div>`}
 const closedTag=o=>isClosed(o)?`<span class="tag g">${T().closed}</span>`:'';
 const dropTag=o=>o.prev&&o.prev.price>o.price?`<span class="drop">${T().dropped}</span>`:'';
 function bdg(o,i){const x=o[i];if(isClosed(x))return '';o=o.filter(y=>!isClosed(y));i=o.indexOf(x);if(o.length<2)return '';return i===0?`<span class="tag">${T().low}</span>`:''}
@@ -108,7 +108,7 @@ function pictureView(t,sf,vm){const c=drawPicture(t,sf,vm);const url=c.toDataURL
  $('#sheetin').innerHTML=`<h2>${L.pt}</h2><img class="pimg" alt="" src="${url}"><div class="links"><button class="best" style="margin:0" id="psh">${L.psave}</button></div><div class="links"><button class="lnk" id="pback">${L.pclose}</button></div>`;
  $('#pback').onclick=sheet;
  $('#psh').onclick=()=>c.toBlob(async b=>{const f=new File([b],'hei-teves-list.png',{type:'image/png'});try{if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:L.ptitle});return}}catch(e){if(e&&e.name==='AbortError')return}const a=document.createElement('a');a.href=url;a.download='hei-teves-list.png';a.click()})}
-function vendors(){const L=T();$('#vendors').innerHTML=D.vendors.map(v=>{const cd=v.closes?L.closesin(dayN(v.closes)):v.event&&dayN(v.event)>=0?L.evin(dayN(v.event)):'';return `<div class="v"><b>${v.url?`<a href="${v.url}" target="_blank" rel="noopener">${esc(v.name)}</a>`:esc(v.name)}</b><span class="vs ${v.status==='live'?'live':v.status==='closed'?'closed':v.status==='dated'?'dated':''}">${L.sd[v.status]}</span><div class="nt">${v.type} · ${v.area}</div>${cd?`<div class="cd">${cd}</div>`:''}<div class="muted">${v.when}</div>${v.pickup?`<div class="pk">${L.pickup}${esc(v.pickup)}</div>`:''}</div>`}).join('')}
+function vendors(){const L=T();$('#vendors').innerHTML=D.vendors.map(v=>{const cd=v.closes?L.closesin(dayN(v.closes)):v.event&&dayN(v.event)>=0?L.evin(dayN(v.event)):'';return `<div class="v"><b>${v.url?`<a href="${v.url}" target="_blank" rel="noopener">${esc(v.name)}</a>`:esc(v.name)}</b><span class="vs ${v.status==='live'||v.status==='listed'?'live':v.status==='closed'?'closed':v.status==='dated'?'dated':''}">${L.sd[v.status]}</span><div class="nt">${[v.type,v.area].filter(Boolean).join(' · ')}</div>${cd?`<div class="cd">${cd}</div>`:''}<div class="muted">${v.when}</div>${v.pickup?`<div class="pk">${L.pickup}${esc(v.pickup)}</div>`:''}</div>`}).join('')}
 function chips(){const L=T();const cs=['All',...new Set(D.sefarim.map(s=>s.cat))];$('#cat').innerHTML=cs.map(c=>`<option ${c===cat?'selected':''} value="${c}">${c==='All'?L.all:catName(c)}</option>`).join('')+`<option value="__sets" ${cat==='__sets'?'selected':''}>${L.sets}</option>`;$('#cat').onchange=e=>{cat=e.target.value;render()}}
 function applyLang(){const L=T();document.documentElement.lang=lang;document.documentElement.dir=lang==='he'?'rtl':'ltr';
  document.querySelectorAll('[data-i18n]').forEach(e=>{const k=e.dataset.i18n;if(L[k]!==undefined)e.innerHTML=L[k]});
@@ -124,7 +124,28 @@ function applyMode(){const t=m==='auto'?(matchMedia('(prefers-color-scheme:dark)
 $('#mode').onclick=()=>{m=modes[(modes.indexOf(m)+1)%3];localStorage.hf_mode=m;applyMode()};
 $('#lang').onclick=()=>{lang=lang==='he'?'en':'he';localStorage.hf_lang=lang;applyLang()};
 $('#share').onclick=async()=>{const d={title:'Hei Teves Finder',text:'Compare Hei Teves sefarim sale prices in one place',url:location.href};try{navigator.share?await navigator.share(d):(await navigator.clipboard.writeText(d.url),alert(T().linkcp))}catch(e){}};
-$('#form').onsubmit=async e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));const msg=$('#formmsg');
-  if(!CONFIG.submitEndpoint){msg.textContent=T().submitprev;return}
-  try{await fetch(CONFIG.submitEndpoint,{method:'POST',body:JSON.stringify(f)});e.target.reset();msg.textContent=T().thanks}catch(x){msg.textContent=T().fail}};
-fetch('data/prices.json').then(r=>r.json()).then(d=>{D=d;D.vendors=D.vendors.filter(v=>v.status!=='watch'||D.offers.some(o=>o.vendor===v.id));applyLang();if(P.get('stores'))$('#stores').open=true;if(P.get('open'))setTimeout(sheet,300);if(P.get('pic')){setTimeout(()=>{const sf=Object.fromEntries(D.sefarim.map(s=>[s.id,s]));pictureView(totals(),sf,vmap());$('#sheet').classList.add('open')},300)}});
+async function loadApproved(d){ // prices the owner approved in the dashboard (public read, owner write)
+ try{const c=new AbortController();const tm=setTimeout(()=>c.abort(),4000);
+  const r=await fetch(`https://firestore.googleapis.com/v1/${HF_FB.db}/heiTevesApproved?pageSize=300&key=${HF_FB.key}`,{signal:c.signal});clearTimeout(tm);if(!r.ok)return;
+  const j=await r.json();const v=f=>f&&(f.stringValue!==undefined?f.stringValue:f.doubleValue!==undefined?f.doubleValue:f.integerValue!==undefined?+f.integerValue:null);
+  (j.documents||[]).forEach(doc=>{const f=doc.fields||{};const id=doc.name.split('/').pop();const price=v(f.price);if(!(price>=0))return;
+   let sid=v(f.seferId);if(!sid||!d.sefarim.some(x=>x.id===sid)){const nm=String(v(f.seferName)||'').slice(0,160);if(!nm)return;sid='c_'+id;d.sefarim.push({id:sid,en:nm,he:'',cat:'More'})}
+   let vid=v(f.vendorId);if(!vid||!d.vendors.some(x=>x.id===vid)){const vn=String(v(f.vendorName)||'').slice(0,120);if(!vn)return;const ex=d.vendors.find(x=>x.name.toLowerCase()===vn.toLowerCase());
+    if(ex)vid=ex.id;else{vid='c_'+vn.toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,40);d.vendors.push({id:vid,name:vn,type:'Sent in and checked',area:'',status:'listed',when:'Prices sent in and checked by the site owner.'})}}
+   const url=String(v(f.url)||'');const reg=v(f.regular);
+   d.offers.push({sefer:sid,vendor:vid,price,regular:reg>0?reg:null,url:/^https?:\/\//.test(url)?url:'',asOf:String(v(f.asOf)||'').slice(0,10)||d.updated,note:String(v(f.note)||'').slice(0,200),srcLabel:'sent in, checked by owner'})})}catch(e){}}
+fetch('data/prices.json').then(r=>r.json()).then(async d=>{await loadApproved(d);D=d;D.vendors=D.vendors.filter(v=>v.status!=='watch'||D.offers.some(o=>o.vendor===v.id));applyLang();if(P.get('stores'))$('#stores').open=true;if(P.get('open'))setTimeout(sheet,300);if(P.get('pic')){setTimeout(()=>{const sf=Object.fromEntries(D.sefarim.map(s=>[s.id,s]));pictureView(totals(),sf,vmap());$('#sheet').classList.add('open')},300)}});
+
+// Photo zoom: tap any sefer picture to see it large
+(function(){let lb;
+ function close(){if(lb){lb.remove();lb=null;document.body.style.overflow=''}}
+ function open(id){const s=D&&D.sefarim.find(x=>x.id===id);if(!s||!s.img)return;close();
+  lb=document.createElement('div');lb.className='lb';lb.setAttribute('role','dialog');lb.setAttribute('aria-label',s.en);
+  lb.innerHTML=`<button class="lbx" aria-label="Close">×</button><img src="${s.img}" alt="${esc(s.en)}"><div class="lbt"><div>${esc(nameOf(s))}</div>${name2(s)?`<div class="lbh">${esc(name2(s))}</div>`:''}${s.imgFrom?`<div class="lbc">${T().photo}${esc(s.imgFrom)}</div>`:''}</div>`;
+  document.body.appendChild(lb);document.body.style.overflow='hidden';
+  lb.onclick=close;let y0=null;lb.addEventListener('touchstart',e=>{y0=e.touches[0].clientY},{passive:true});
+  lb.addEventListener('touchend',e=>{if(y0!==null&&Math.abs(e.changedTouches[0].clientY-y0)>60)close();y0=null},{passive:true})}
+ document.addEventListener('click',e=>{const p=e.target.closest&&e.target.closest('.zoomable');if(!p)return;e.preventDefault();e.stopPropagation();open(p.dataset.s)},true);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+ if(P.get('zoom'))setTimeout(()=>open(P.get('zoom')),600)})();
+if(P.get('submit'))setTimeout(()=>{const d=document.getElementById('submit');d.open=true;const k=document.querySelector(`#kinds [data-k="${P.get('submit')}"]`);if(k)k.click();d.scrollIntoView()},700);
