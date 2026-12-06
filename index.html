@@ -10,6 +10,7 @@
   <div class="word">Hei Teves <span>Finder</span></div>
   <nav>
     <button id="listbtn" class="lnk">My list</button>
+    <button id="lang" class="lnk">עברית</button>
     <button id="mode" class="lnk">Day</button>
     <button id="share" class="lnk">Share</button>
   </nav>
@@ -17,38 +18,36 @@
 <main>
   <section class="hero">
     <p class="date" id="count"></p>
-    <h1>Find the lowest price<br>for any sefer</h1>
-    <div class="search"><input id="q" type="search" placeholder="Search a sefer, English or Hebrew" autocomplete="off" aria-label="Search sefarim"><button id="clear" hidden aria-label="Clear">×</button></div>
-    <div class="filters">
-      <select id="cat" aria-label="Category"></select>
-    </div>
+    <h1 data-i18n="h1">Find the lowest price<br>for any sefer</h1>
+    <div class="search"><input id="q" type="search" placeholder="Search a sefer, English or Hebrew" data-i18n-ph="ph" autocomplete="off" aria-label="Search"><button id="clear" hidden aria-label="Clear">×</button></div>
+    <div class="filters"><select id="cat" aria-label="Category"></select></div>
     <p class="meta" id="meta"></p>
   </section>
 
   <div id="results"></div>
 
   <section class="block">
-    <details id="stores"><summary>Stores and sales</summary><div id="vendors"></div></details>
-    <details id="submit"><summary>Know a price? Add it</summary>
+    <details id="stores"><summary data-i18n="stores">Stores and sales</summary><div id="vendors"></div></details>
+    <details id="submit"><summary data-i18n="addp">Know a price? Add it</summary>
       <form id="form">
-        <p class="muted">Send a sale price with a link or a photo of the flyer. We check it before it shows.</p>
-        <label>Store, school or vendor<input name="vendor" required></label>
-        <label>Sefer name<input name="sefer" required></label>
-        <div class="row"><label>Sale price ($)<input name="price" type="number" step="0.01" min="0" required></label><label>Regular price ($, optional)<input name="regular" type="number" step="0.01" min="0"></label></div>
-        <label>Link to the sale or flyer<input name="url" type="url" placeholder="https://"></label>
-        <label>Dates, pickup or shipping notes<input name="note"></label>
-        <label>Your name or contact (optional, not shown)<input name="contact"></label>
-        <button class="primary" type="submit">Send for review</button>
+        <p class="muted" data-i18n="f_intro">Send a sale price with a link or a photo of the flyer. We check it before it shows.</p>
+        <label><span data-i18n="f_vendor">Store, school or vendor</span><input name="vendor" required></label>
+        <label><span data-i18n="f_sefer">Sefer name</span><input name="sefer" required></label>
+        <div class="row"><label><span data-i18n="f_price">Sale price ($)</span><input name="price" type="number" step="0.01" min="0" required></label><label><span data-i18n="f_reg">Regular price ($, optional)</span><input name="regular" type="number" step="0.01" min="0"></label></div>
+        <label><span data-i18n="f_url">Link to the sale or flyer</span><input name="url" type="url" placeholder="https://"></label>
+        <label><span data-i18n="f_note">Dates, pickup or shipping notes</span><input name="note"></label>
+        <label><span data-i18n="f_contact">Your name or contact (optional, not shown)</span><input name="contact"></label>
+        <button class="primary" type="submit" data-i18n="f_send">Send for review</button>
         <p class="muted" id="formmsg" role="status"></p>
       </form>
     </details>
-    <details id="how"><summary>How prices get here</summary>
-      <p class="muted">Every price is copied from the store's own page, catalog or flyer, with the date we saw it. Stores and schools can send their list, and anyone can send a flyer. Nothing shows until it is checked.</p>
-      <p class="muted">Prices change. Confirm at checkout. Shipping, tax and pickup differ by store. This site is not run by any store.</p>
+    <details id="how"><summary data-i18n="how">How prices get here</summary>
+      <p class="muted" data-i18n="how1">Every price is copied from the store's own page, catalog or flyer, with the date we saw it. Stores and schools can send their list, and anyone can send a flyer. Nothing shows until it is checked.</p>
+      <p class="muted" data-i18n="how2">Prices change. Confirm at checkout. Shipping, tax and pickup differ by store. This site is not run by any store.</p>
     </details>
   </section>
 </main>
-<footer>Hei Teves 5787 · Tuesday, December 15, 2026</footer>
+<footer data-i18n="foot">Hei Teves 5787 · Tuesday, December 15, 2026</footer>
 <div class="sheet" id="sheet"><div class="in" id="sheetin"></div></div>
 <script src="app.js"></script>
 <script src="integrations.js"></script>

@@ -2995,7 +2995,8 @@
    "status": "closed",
    "when": "Sale closed. The school's page said \"The sale is closed\" when checked Dec 5, 2026 (about 8 PM). Orders were due Thursday 23 Kislev (Dec 3), 3:00 PM, per its printed catalog and page. Seforim go to the talmidim in yeshiva. Questions: school office 718-774-4131 (from the school's page). Prices below are reference only.",
    "src": "https://yttl.org/sefer/ and printed catalog PDF from the user",
-   "closed": true
+   "closed": true,
+   "pickup": "Seforim go to the talmidim in yeshiva, per the school's page."
   },
   {
    "id": "ohrmen",
@@ -3015,7 +3016,8 @@
    "url": "https://collive.com/this-hei-teves-sichos-kodesh-for-just-890/",
    "status": "live",
    "when": "Hei Teves price, 200 sets only.",
-   "src": "https://collive.com/this-hei-teves-sichos-kodesh-for-just-890/"
+   "src": "https://collive.com/this-hei-teves-sichos-kodesh-for-just-890/",
+   "pickup": "Pick-up in Crown Heights is included in the price. Shipping in the US is $150. Pick-up in Kfar Chabad, Israel is $150."
   },
   {
    "id": "nyack",
@@ -3025,7 +3027,9 @@
    "url": "https://chabadyeshiva.org/news/nyack-yeshiva-hey-teves-seforim-sale-2026/",
    "status": "dated",
    "when": "In-person sale Tuesday, Dec 15, 2026 (5 Tevet) from 8:00 PM. Prices not published yet.",
-   "src": "https://chabadyeshiva.org/news/nyack-yeshiva-hey-teves-seforim-sale-2026/"
+   "src": "https://chabadyeshiva.org/news/nyack-yeshiva-hey-teves-seforim-sale-2026/",
+   "pickup": "In person at 45 South Blvd, Nyack, NY.",
+   "event": "2026-12-15T20:00:00-05:00"
   },
   {
    "id": "kehot",
@@ -3078,5 +3082,5 @@
    "src": "https://samsaves.com/hey-teves-book-sales-deals-mega-list/"
   }
  ],
- "_note": "Vendors with status 'watch' have no 2026 data yet and are hidden by app.js. To add one: change its status to 'live' or 'dated' and add offers."
+ "_note": "Vendors with status 'watch' have no 2026 data yet and are hidden by app.js. To add one: change its status to 'live' or 'dated' and add offers. Optional vendor fields: pickup (text, confirmed only), event or closes (ISO date, confirmed only). Optional offer field: prev {price, date} set when a price goes down; the site then shows a Price dropped mark. See DATA-UPDATE.md."
 }
