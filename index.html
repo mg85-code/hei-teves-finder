@@ -19,6 +19,7 @@
   <p class="sub">Search a sefer. See every Hei Teves price we have, lowest first.</p>
   <div class="search"><input id="q" type="search" placeholder="Search a sefer, e.g. Tanya or תניא" autocomplete="off" aria-label="Search sefarim"><button id="clear" hidden>×</button></div>
   <div class="chips" id="chips"></div>
+  <label class="tog"><input type="checkbox" id="studl" checked> Include student-only prices (Crown Heights schools)</label>
   <div class="meta" id="meta"></div>
 </section>
 <main>
@@ -52,6 +53,8 @@
   </section>
 </main>
 <footer>Hei Teves Finder · 5 Tevet 5787 · Dec 15, 2026 · Prices listed with their source and date</footer>
+<button class="fab" id="fab" hidden></button>
+<div class="sheet" id="sheet"><div class="in" id="sheetin"></div></div>
 <script src="app.js"></script>
 <script src="integrations.js"></script>
 </body></html>

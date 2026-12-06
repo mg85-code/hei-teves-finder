@@ -5,577 +5,769 @@
    "id": "y1",
    "he": "סידור חזן",
    "en": "Siddur Chazzan Size",
-   "cat": "Siddur & Tehillim"
+   "cat": "Siddur & Tehillim",
+   "img": "img/y1.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y2",
    "he": "סידור גדול",
    "en": "Siddur Large Size",
-   "cat": "Siddur & Tehillim"
+   "cat": "Siddur & Tehillim",
+   "img": "img/y2.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y3",
    "he": "סידור בינוני",
    "en": "Siddur Medium Size",
-   "cat": "Siddur & Tehillim"
+   "cat": "Siddur & Tehillim",
+   "img": "img/y3.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y4",
    "he": "סידור קטן כריכה רכה",
    "en": "Siddur Small Size, Soft Cover",
-   "cat": "Siddur & Tehillim"
+   "cat": "Siddur & Tehillim",
+   "img": "img/y4.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y5",
    "he": "מנחה מעריב",
    "en": "Mincha Maariv Siddur",
-   "cat": "Siddur & Tehillim"
+   "cat": "Siddur & Tehillim",
+   "img": "img/y5.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y6",
    "he": "תהלים חזן",
    "en": "Tehillim Chazzan Size",
-   "cat": "Siddur & Tehillim"
+   "cat": "Siddur & Tehillim",
+   "img": "img/y6.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y7",
    "he": "תהלים גדול",
    "en": "Tehillim Large Size",
-   "cat": "Siddur & Tehillim"
+   "cat": "Siddur & Tehillim",
+   "img": "img/y7.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y8",
    "he": "תהלים בינוני",
    "en": "Tehillim Medium Size",
-   "cat": "Siddur & Tehillim"
+   "cat": "Siddur & Tehillim",
+   "img": "img/y8.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y9",
    "he": "תהלים כיס",
    "en": "Tehillim Mini Pocket Size",
-   "cat": "Siddur & Tehillim"
+   "cat": "Siddur & Tehillim",
+   "img": "img/y9.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y10",
    "he": "חתת אנגלית גדול",
    "en": "English Chitas, Large Size",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y10.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y11",
    "he": "חתת אנגלית קטן",
    "en": "English Chitas, Medium Size",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y11.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y12",
    "he": "חתת גדול",
    "en": "Chitas Large Size",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y12.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y13",
    "he": "חתת בינוני",
    "en": "Chitas Medium Size",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y13.png",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y14",
    "he": "חומש אידיש אורי וישעי - סט ה' כרכים",
    "en": "Yiddish Chumash, Ori Veyishei (5-Volume Set)",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y14.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y15",
    "he": "חומש מאירת עינים - סט ה' כרכים",
    "en": "Chumash Meiras Einayim (Red, 5-Volume Set)",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y15.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y16",
    "he": "נ\"ך מקראות גדולות מיר",
    "en": "Nach Mikraos Gedolos (Mir Set)",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y16.gif",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y17",
    "he": "נ\"ך אידיש - יש אם למקרא",
    "en": "Yiddish Nach, Yesh Eim LaMikra (Set)",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y17.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y18",
    "he": "משניות אידיש - פירושה המשולשת",
    "en": "Yiddish Mishnayos, Peirusha HaMeshuleshes",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y18.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y19",
    "he": "משניות אידיש - משנת יהודה",
    "en": "Yiddish Mishnayos, Mishnas Yehuda",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y19.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y20",
    "he": "משניות פאר המקרא - ג' כרכים",
    "en": "Mishnayos Pe’er HaMikra (3-Volume Set)",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y20.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y21",
    "he": "חומש כיס - סט ה' כרכים",
    "en": "Pocket Chumash (5-Volume Set)",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y21.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y22",
    "he": "משניות פאר המקרא כיס - ו' כרכים",
    "en": "Pocket Mishnayos Pe’er HaMikra (6-Volume Set)",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y22.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y23",
    "he": "שניים מקרא ואחד תרגום כיס - ה' כרכים",
    "en": "Pocket Shnayim Mikra V’Echad Targum (5-Volume Set)",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y23.png",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y24",
    "he": "מבוא לתלמוד",
    "en": "Introduction to Gemara",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y24.png",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y25",
    "he": "משניות כרך אחד",
    "en": "Mishnayos in One Volume",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y25.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y26",
    "he": "שניים מקרא ואחד תרגום - ב' כרכים",
    "en": "Shnayim Mikra V’Echad Targum (2-Volume Set)",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y26.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y27",
    "he": "משניות מבוארת עם ציורים - מועד קטן",
    "en": "Mishnayos with Pictures – Moed Katan",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y27.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y28",
    "he": "משניות מבוארת עם ציורים - שקלים",
    "en": "Mishnayos with Pictures – Shekalim",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y28.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y29",
    "he": "משניות מבוארת עם ציורים - ברכות",
    "en": "Mishnayos with Pictures – Brachos",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y29.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y30",
    "he": "משניות מבוארת עם ציורים - תענית",
    "en": "Mishnayos with Pictures – Taanis",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y30.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y31",
    "he": "משניות מבוארת עם ציורים - חגיגה",
    "en": "Mishnayos with Pictures – Chagigah",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y31.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y32",
    "he": "משניות מבוארת עם ציורים - מגילה",
    "en": "Mishnayos with Pictures – Megillah",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y32.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y33",
    "he": "משניות מבוארת עם ציורים - סוכה",
    "en": "Mishnayos with Pictures – Sukkah",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y33.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y34",
    "he": "משניות מבוארת עם ציורים - ראש השנה",
    "en": "Mishnayos with Pictures – Rosh Hashanah",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y34.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y35",
    "he": "משניות מבוארת עם ציורים - ביצה",
    "en": "Mishnayos with Pictures – Beitzah",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y35.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y36",
    "he": "משניות מבוארת עם ציורים - שבת",
    "en": "Mishnayos with Pictures – Shabbos",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y36.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y37",
    "he": "משניות מבוארת עם ציורים - פסחים",
    "en": "Mishnayos with Pictures – Pesachim",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y37.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y38",
    "he": "משניות מבוארת עם ציורים - יומא",
    "en": "Mishnayos with Pictures – Yoma",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y38.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y39",
    "he": "תניא גדול - קהת",
    "en": "Tanya Large Size (Kehos)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y39.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y40",
    "he": "תניא בינוני - היכל מנחם",
    "en": "Tanya Medium Size (Heichal Menachem)",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y40.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y41",
    "he": "תניא מיני",
    "en": "Tanya Mini Pocket Size",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y41.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y42",
    "he": "תניא השלם",
    "en": "Tanya HaShalem",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y42.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y43",
    "he": "לקוטי תורה - תורה אור סט",
    "en": "Likkutei Torah and Torah Ohr Set",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y43.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y44",
    "he": "דער רבי רעדט צו קינדער- אידיש סט",
    "en": "Der Rebbe Redt Tzu Kinder (Yiddish Set)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y44.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y45",
    "he": "דער רבי רעדט צו קינדער- אנגלית סט",
    "en": "The Rebbe Speaks to Children (English Set)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y45.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y46",
    "he": "ספר המאמרים מלוקט מנוקד",
    "en": "Sefer HaMaamarim Melukat (Menukad)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y46.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y47",
    "he": "א ברכה מיט טעם - אנגלית",
    "en": "A Bracha Mit Taam (English)",
-   "cat": "English & biographies"
+   "cat": "English & biographies",
+   "img": "img/y47.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y48",
    "he": "א ברכה מיט טעם - אידיש",
    "en": "A Bracha Mit Taam (Yiddish)",
-   "cat": "English & biographies"
+   "cat": "English & biographies",
+   "img": "img/y48.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y49",
    "he": "א גוט שבת - ל\"ט מלאכות - אנגלית",
    "en": "A Gut Shabbos – 39 Melachos (English)",
-   "cat": "English & biographies"
+   "cat": "English & biographies",
+   "img": "img/y49.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y50",
    "he": "א גוט שבת - ל\"ט מלאכות - אידיש",
    "en": "A Gut Shabbos – 39 Melachos (Yiddish)",
-   "cat": "English & biographies"
+   "cat": "English & biographies",
+   "img": "img/y50.jpeg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y51",
    "he": "א גוט שבת - מוקצה - אנגלית",
    "en": "A Gut Shabbos – Muktzah (English)",
-   "cat": "English & biographies"
+   "cat": "English & biographies",
+   "img": "img/y51.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y52",
    "he": "א גוט שבת - מוקצה - אידיש",
    "en": "A Gut Shabbos – Muktzah (Yiddish)",
-   "cat": "English & biographies"
+   "cat": "English & biographies",
+   "img": "img/y52.jpeg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y53",
    "he": "רמבם כיס 8 כרכים",
    "en": "Pocket Rambam (8-Volume Set)",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y53.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y54",
    "he": "רמבם כרך אחד",
    "en": "Rambam in One Volume",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y54.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y55",
    "he": "הבית היהודי - אנגלית",
    "en": "The Jewish Home (English, 2-Volume Set)",
-   "cat": "English & biographies"
+   "cat": "English & biographies",
+   "img": "img/y55.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y56",
    "he": "ילקוט בר מצוה - אנגלית",
    "en": "Yalkut Bar Mitzvah (English)",
-   "cat": "English & biographies"
+   "cat": "English & biographies",
+   "img": "img/y56.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y57",
    "he": "יהדות בוך 5",
    "en": "Yahadus Book 5",
-   "cat": "English & biographies"
+   "cat": "English & biographies",
+   "img": "img/y57.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y58",
    "he": "יהדות בוך 4",
    "en": "Yahadus Book 4",
-   "cat": "English & biographies"
+   "cat": "English & biographies",
+   "img": "img/y58.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y59",
    "he": "יהדות בוך 3",
    "en": "Yahadus Book 3",
-   "cat": "English & biographies"
+   "cat": "English & biographies",
+   "img": "img/y59.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y60",
    "he": "יהדות בוך 2",
    "en": "Yahadus Book 2",
-   "cat": "English & biographies"
+   "cat": "English & biographies",
+   "img": "img/y60.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y61",
    "he": "יהדות בוך 1",
    "en": "Yahadus Book 1",
-   "cat": "English & biographies"
+   "cat": "English & biographies",
+   "img": "img/y61.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y62",
    "he": "קיצור שולחן ערוך",
    "en": "Kitzur Shulchan Aruch",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y62.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y63",
    "he": "שולחן ערוך סט - ז' כרכים",
    "en": "Shulchan Aruch (7-Volume Set)",
-   "cat": "Torah & Halacha"
+   "cat": "Torah & Halacha",
+   "img": "img/y63.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y64",
    "he": "כתר שם טוב (בעל שם טוב)",
    "en": "Keser Shem Tov (Baal Shem Tov)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y64.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y65",
    "he": "אור תורה (מגיד)",
    "en": "Ohr Torah (Maggid)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y65.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y66",
    "he": "סידור עם דא\"ח (אלטער רבי)",
    "en": "Siddur Im Dach (Alter Rebbe)",
-   "cat": "Siddur & Tehillim"
+   "cat": "Siddur & Tehillim",
+   "img": "img/y66.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y67",
    "he": "בד קודש (מיטעלער רבי)",
    "en": "Bad Kodesh (Mitteler Rebbe)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y67.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y68",
    "he": "דרך חיים (מיטעלער רבי)",
    "en": "Derech Chaim (Mitteler Rebbe)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y68.png",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y69",
    "he": "דרך מצותיך (צמח צדק)",
    "en": "Derech Mitzvosecha (Tzemach Tzedek)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y69.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y70",
    "he": "ספר התולדות מהר\"ש (רבי מהר\"ש)",
    "en": "Sefer HaToldos Maharash (Rebbe Maharash)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y70.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y71",
    "he": "מאמר איתא במדרש תהלים אנגלית (רבי מהר\"ש)",
    "en": "Maamar Isa B’Midrash Tehillim (English, Rebbe Maharash)",
-   "cat": "Siddur & Tehillim"
+   "cat": "Siddur & Tehillim",
+   "img": "img/y71.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y72",
    "he": "קונטרס ומעין - אנגלית (רש\"ב)",
    "en": "Overcoming Folly (English, Rebbe Rashab)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y72.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y73",
    "he": "קונטרס החלצו (רש\"ב)",
    "en": "Kuntres Heichaltzu (Rebbe Rashab)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y73.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y74",
    "he": "קונטרס התפלה (רש\"ב)",
    "en": "Kuntres HaTefillah (Rebbe Rashab)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y74.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y75",
    "he": "קונטרס חנוך לנער (רש\"ב)",
    "en": "Kuntres Chanoch LaNaar (Rebbe Rashab)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y75.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y76",
    "he": "קונטרס העבודה (רש\"ב)",
    "en": "Kuntres HaAvodah (Rebbe Rashab)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y76.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y77",
    "he": "קונטרס עץ החיים (רש\"ב)",
    "en": "Kuntres Eitz HaChaim (Rebbe Rashab)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y77.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y78",
    "he": "קונטרס ומעין (רש\"ב)",
    "en": "Kuntres U’Maayan (Rebbe Rashab)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y78.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y79",
    "he": "ספר המאמרים אידיש (פריערדיקער רבי)",
    "en": "Sefer HaMaamarim Yiddish (Frierdiker Rebbe)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y79.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y80",
    "he": "לקוטי דיבורים (פריערדיקער רבי)",
    "en": "Likkutei Dibburim (Frierdiker Rebbe)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y80.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y81",
    "he": "לקוטי דיבורים אנגלית (פריערדיקער רבי)",
    "en": "Likkutei Dibburim (English, 5-Volume Set)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y81.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y82",
    "he": "לקוטי לוי יצחק סט (ר' לוי'ק)",
    "en": "Likkutei Levi Yitzchok Set (Reb Levik)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y82.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y83",
    "he": "",
    "en": "The English Letters",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y83.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y84",
    "he": "בשורת הגאולה אידיש (רבי)",
    "en": "Besuras HaGeulah (Yiddish, the Rebbe)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y84.png",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y85",
    "he": "ספר המאמרים גאולה ומשיח (רבי)",
    "en": "Sefer HaMaamarim Geulah U’Moshiach (the Rebbe)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y85.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y86",
    "he": "היום יום כיס",
    "en": "Hayom Yom, Compact Size",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y86.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y87",
    "he": "היום יום אנגלית",
    "en": "Tackling Life’s Tasks (Hayom Yom, Compact English Edition)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y87.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y88",
    "he": "",
    "en": "Alter Rebbe",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y88.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y89",
    "he": "",
    "en": "Mittleer Rebbe",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y89.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y90",
    "he": "",
    "en": "Tzemach Tzedek",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y90.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y91",
    "he": "",
    "en": "Reb Pinchas Reizes",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y91.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y92",
    "he": "",
    "en": "Reb Hillel Paritcher",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y92.png",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y93",
    "he": "",
    "en": "Reb Binyomin Kletzker",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y93.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y94",
    "he": "",
    "en": "The Shpoler Zeide",
-   "cat": "English & biographies"
+   "cat": "English & biographies",
+   "img": "img/y94.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y95",
    "he": "",
    "en": "The Brothers of Slavita",
-   "cat": "English & biographies"
+   "cat": "English & biographies",
+   "img": "img/y95.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y96",
    "he": "",
    "en": "Hei Teves — Didan Notzach",
-   "cat": "English & biographies"
+   "cat": "English & biographies",
+   "img": "img/y96.png",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y97",
@@ -593,91 +785,407 @@
    "id": "y99",
    "he": "",
    "en": "Life Stories of Chassidim",
-   "cat": "English & biographies"
+   "cat": "English & biographies",
+   "img": "img/y99.png",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y100",
    "he": "",
    "en": "The Rebbe Maharash - A Biography",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y100.png",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y101",
    "he": "",
    "en": "A Prince in Prison",
-   "cat": "English & biographies"
+   "cat": "English & biographies",
+   "img": "img/y101.png",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y102",
    "he": "",
    "en": "Dawn of Chassidus 2 Vol Set",
-   "cat": "English & biographies"
+   "cat": "English & biographies",
+   "img": "img/y102.png",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y103",
    "he": "פון ליובאוויטשער רבי'נס הויף",
    "en": "Fun Lubavitcher Rebbens Hoif",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y103.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y104",
    "he": "ליובאוויטשער רבי'נס זכרונות - אידיש",
    "en": "Lubavitcher Rebbe’s Zichronos (Yiddish)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y104.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y105",
    "he": "Lubavitcher Rebbe’s Memoirs",
    "en": "English",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y105.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y106",
    "he": "ללא מורא - ר' לוי'ק",
    "en": "Lelo Mora (Reb Levik)",
-   "cat": "Chassidus & the Rebbe"
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/y106.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y107",
    "he": "",
    "en": "Tzedakah Box Stainless Steel w/ Marble Design",
-   "cat": "Gifts & pushkas"
+   "cat": "Gifts & pushkas",
+   "img": "img/y107.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y108",
    "he": "",
    "en": "Tzedakah Box Wood Blue",
-   "cat": "Gifts & pushkas"
+   "cat": "Gifts & pushkas",
+   "img": "img/y108.jpeg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y109",
    "he": "",
    "en": "Paint Your Own Tzedaka Box",
-   "cat": "Gifts & pushkas"
+   "cat": "Gifts & pushkas",
+   "img": "img/y109.jpeg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y110",
    "he": "",
    "en": "Wave Tzedakah Box",
-   "cat": "Gifts & pushkas"
+   "cat": "Gifts & pushkas",
+   "img": "img/y110.jpeg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y112",
    "he": "",
    "en": "Tzedakah Box Yerushalayim",
-   "cat": "Gifts & pushkas"
+   "cat": "Gifts & pushkas",
+   "img": "img/y112.jpeg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "y114",
    "he": "",
    "en": "Tzedakah Bag Leather Look",
-   "cat": "Gifts & pushkas"
+   "cat": "Gifts & pushkas",
+   "img": "img/y114.jpg",
+   "imgFrom": "yttl.org catalog"
   },
   {
    "id": "sk",
    "he": "סיכות קודש - סט שלם",
    "en": "Sichos Kodesh, complete set (5710-5741)",
    "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "o1",
+   "he": "מאמרים מלוקט ד\"כ",
+   "en": "Maamarim Melukat, 4 volumes",
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/o1.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o2",
+   "he": "מאמרים מועדים, ד' חלקים",
+   "en": "Maamarim Moadim, 4 volumes",
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/o2.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o3",
+   "he": "סט לקוטי שיחות 40 כרכים",
+   "en": "Likkutei Sichos, 40-volume set",
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/o3.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o4",
+   "he": "סט לקוטי שיחות פרשיות 46 כרכים",
+   "en": "Likkutei Sichos by parsha, 46-volume set",
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/o4.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o5",
+   "he": "ספר השיחות י\"ב כרכים",
+   "en": "Sefer HaSichos, 12 volumes",
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/o5.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o6",
+   "he": "חידושים וביאורים בעניני גאולה ומשיח",
+   "en": "Chiddushim u'Biurim in Geulah and Moshiach",
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/o6.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o7",
+   "he": "לקוטי שיחות מועדים",
+   "en": "Likkutei Sichos Moadim (set)",
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/o7.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o8",
+   "he": "",
+   "en": "Eternal Life, 3 Maamarim (English set)",
+   "cat": "English & biographies",
+   "img": "img/o8.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o9",
+   "he": "תניא חסידות מבוארת",
+   "en": "Tanya, Chassidus Mevoaros (3 volumes)",
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/o9.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o10",
+   "he": "חסידות מבוארת",
+   "en": "Chassidus Mevoaros",
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/o10.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o11",
+   "he": "לקוטי שיחות אייר, פסח שני, ל\"ג בעומר",
+   "en": "Likkutei Sichos: Iyar, Pesach Sheni, Lag BaOmer (3 volumes)",
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/o11.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o12",
+   "he": "ספר המאמרים מלוקט (6 כרכים)",
+   "en": "Sefer HaMaamarim Melukat, 6 volumes",
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/o12.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o13",
+   "he": "ספר המאמרים באתי לגני",
+   "en": "Sefer HaMaamarim Basi LeGani",
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/o13.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o14",
+   "he": "",
+   "en": "Likkutei Sichos in English (set)",
+   "cat": "English & biographies",
+   "img": "img/o14.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o15",
+   "he": "צוואת הריב\"ש",
+   "en": "Tzavaas HaRibash (Baal Shem Tov)",
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/o15.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o16",
+   "he": "אגרות קודש (אדמו\"ר הזקן)",
+   "en": "Igros Kodesh of the Alter Rebbe",
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/o16.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o17",
+   "he": "עטרת ראש (מיטעלער רבי)",
+   "en": "Ateres Rosh (Mitteler Rebbe)",
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/o17.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o18",
+   "he": "אגרות קודש (צמח צדק)",
+   "en": "Igros Kodesh of the Tzemach Tzedek",
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/o18.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o19",
+   "he": "קונטרס ומעין (רבי רש\"ב)",
+   "en": "Kuntres U'Maayan (Rebbe Rashab), hardcover",
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/o19.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o20",
+   "he": "ספר המאמרים (הרבי)",
+   "en": "Sefer HaMaamarim (the Rebbe)",
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/o20.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o21",
+   "he": "פניני לוי יצחק",
+   "en": "Pinei Levi Yitzchok (Reb Levik)",
+   "cat": "Chassidus & the Rebbe",
+   "img": "img/o21.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o22",
+   "he": "",
+   "en": "The Rebbeim, biography (soft cover)",
+   "cat": "English & biographies",
+   "img": "img/o22.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o23",
+   "he": "תיקון קוראים",
+   "en": "Tikun Korim",
+   "cat": "Torah & Halacha",
+   "img": "img/o23.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o24",
+   "he": "",
+   "en": "The Priceless Treasure of Birkas Kohanim",
+   "cat": "English & biographies",
+   "img": "img/o24.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o25",
+   "he": "משניות קול הלשון מסכת סוכה",
+   "en": "Mishnayos Kol HaLashon, Maseches Sukkah",
+   "cat": "Torah & Halacha",
+   "img": "img/o25.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o26",
+   "he": "שערי המשנה מסכת מגילה אידיש",
+   "en": "Shaarei HaMishna, Maseches Megillah (Yiddish)",
+   "cat": "Torah & Halacha",
+   "img": "img/o26.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o27",
+   "he": "סט משניות כיס",
+   "en": "Pocket Mishnayos set",
+   "cat": "Torah & Halacha",
+   "img": "img/o27.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o28",
+   "he": "",
+   "en": "The Rebbe's English Letters, Vol. 2 (NEW)",
+   "cat": "English & biographies",
+   "img": "img/o28.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o29",
+   "he": "הלכות בית הבחירה",
+   "en": "Hilchos Beis HaBechirah",
+   "cat": "Torah & Halacha",
+   "img": "img/o29.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o30",
+   "he": "",
+   "en": "Yud Tes Kislev: The Inside Story (NEW)",
+   "cat": "English & biographies",
+   "img": "img/o30.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o31",
+   "he": "",
+   "en": "In the Trenches (4\" x 6\" hardcover)",
+   "cat": "English & biographies",
+   "img": "img/o31.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o32",
+   "he": "",
+   "en": "My Gulag Life (4\" x 6\" hardcover)",
+   "cat": "English & biographies",
+   "img": "img/o32.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o33",
+   "he": "",
+   "en": "Lekovod Shabbos Kodesh (NEW)",
+   "cat": "English & biographies",
+   "img": "img/o33.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o34",
+   "he": "היום יום לשון הרב עם ניקוד",
+   "en": "Hayom Yom in English: Tackling Life's Tasks (Vol. 1-2)",
+   "cat": "English & biographies",
+   "img": "img/o34.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o35",
+   "he": "ספר המאמרים (5 מאמרים הרבי)",
+   "en": "Lessons in Maamarim: 5 of the Rebbe's classic Maamarim",
+   "cat": "English & biographies",
+   "img": "img/o35.jpg",
+   "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "o36",
+   "he": "באתי לגני תש\"י",
+   "en": "Lessons in Basi LeGani, 5710",
+   "cat": "English & biographies",
+   "img": "img/o36.jpg",
+   "imgFrom": "the sale flyer"
   }
  ],
  "offers": [
@@ -1697,6 +2205,766 @@
    "url": "https://collive.com/this-hei-teves-sichos-kodesh-for-just-890/",
    "asOf": "2026-12-01",
    "note": "Only 200 sets. Pickup in Crown Heights included. US shipping +$150. Order at SK890.ORG."
+  },
+  {
+   "sefer": "y45",
+   "vendor": "ohrmen",
+   "price": 40,
+   "regular": 85,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "6-volume English set (NEW). Flyer list price $85.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y44",
+   "vendor": "ohrmen",
+   "price": 40,
+   "regular": 85,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Yiddish set. Flyer list price $85.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y80",
+   "vendor": "ohrmen",
+   "price": 40,
+   "regular": 85,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "4-volume Hebrew set. Flyer list price $85.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y46",
+   "vendor": "ohrmen",
+   "price": 65,
+   "regular": 85,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Menukad, 6 volumes. Flyer list price $85.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y84",
+   "vendor": "ohrmen",
+   "price": 7,
+   "regular": 10,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y65",
+   "vendor": "ohrmen",
+   "price": 16,
+   "regular": 32,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price (Kehos) $32.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y70",
+   "vendor": "ohrmen",
+   "price": 7,
+   "regular": 13,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Soft cover. Flyer list price (Kehos) $13.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y79",
+   "vendor": "ohrmen",
+   "price": 12,
+   "regular": 25,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price (Kehos) $25.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y88",
+   "vendor": "ohrmen",
+   "price": 12,
+   "regular": 20,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Rebbeim biography series. Flyer list price (Kehos) $20.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y89",
+   "vendor": "ohrmen",
+   "price": 14,
+   "regular": 22,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Rebbeim biography series. Flyer list price $22.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y90",
+   "vendor": "ohrmen",
+   "price": 16,
+   "regular": 24,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Rebbeim biography series. Flyer list price (Kehos) $24.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y91",
+   "vendor": "ohrmen",
+   "price": 9,
+   "regular": 14,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y92",
+   "vendor": "ohrmen",
+   "price": 9,
+   "regular": 14,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y93",
+   "vendor": "ohrmen",
+   "price": 9,
+   "regular": 14,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y94",
+   "vendor": "ohrmen",
+   "price": 9,
+   "regular": 12,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y95",
+   "vendor": "ohrmen",
+   "price": 9,
+   "regular": 15,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y102",
+   "vendor": "ohrmen",
+   "price": 24,
+   "regular": 50,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "2-volume set. Flyer list price $50.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y99",
+   "vendor": "ohrmen",
+   "price": 12,
+   "regular": 25,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y100",
+   "vendor": "ohrmen",
+   "price": 11,
+   "regular": 25,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y101",
+   "vendor": "ohrmen",
+   "price": 14,
+   "regular": 30,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "NEW.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y97",
+   "vendor": "ohrmen",
+   "price": 15,
+   "regular": 30,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Soft cover, 2 volumes. Flyer list price $30.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y24",
+   "vendor": "ohrmen",
+   "price": 21,
+   "regular": 32,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer title: Visual Introduction to Gemara. Flyer list price (Kehos) $32.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y37",
+   "vendor": "ohrmen",
+   "price": 18,
+   "regular": 21,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer says price is per volume.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y38",
+   "vendor": "ohrmen",
+   "price": 19,
+   "regular": 24,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer says price is per volume.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y34",
+   "vendor": "ohrmen",
+   "price": 19,
+   "regular": 22,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y26",
+   "vendor": "ohrmen",
+   "price": 20,
+   "regular": 26,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer shows 2 volumes.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y20",
+   "vendor": "ohrmen",
+   "price": 19,
+   "regular": 25,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "3-volume set.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o1",
+   "vendor": "ohrmen",
+   "price": 40,
+   "regular": 94,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price (Kehos) $94.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o2",
+   "vendor": "ohrmen",
+   "price": 40,
+   "regular": null,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer shows $40 for the 4-volume set and $12 per volume (Kehos $18 per volume).",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user",
+   "unit": "set"
+  },
+  {
+   "sefer": "o3",
+   "vendor": "ohrmen",
+   "price": 280,
+   "regular": 350,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer shows 7 x $40 = $280. Flyer list price $350.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o4",
+   "vendor": "ohrmen",
+   "price": 280,
+   "regular": 350,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer shows 7 x $40 = $280. Flyer list price $350.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o5",
+   "vendor": "ohrmen",
+   "price": 105,
+   "regular": 145,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price $145.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o6",
+   "vendor": "ohrmen",
+   "price": 15,
+   "regular": 25,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price $25.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o7",
+   "vendor": "ohrmen",
+   "price": 105,
+   "regular": 150,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price $150.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o8",
+   "vendor": "ohrmen",
+   "price": 40,
+   "regular": 58,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price $58.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o9",
+   "vendor": "ohrmen",
+   "price": 40,
+   "regular": null,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer shows $40 for 3 volumes and $15 per volume (Kehos $25 per volume).",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user",
+   "unit": "set"
+  },
+  {
+   "sefer": "o10",
+   "vendor": "ohrmen",
+   "price": 16,
+   "regular": 28,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Price per volume. Flyer list price (Kehos) $28 per volume.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user",
+   "unit": "vol"
+  },
+  {
+   "sefer": "o11",
+   "vendor": "ohrmen",
+   "price": 28,
+   "regular": 45,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price $45.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o12",
+   "vendor": "ohrmen",
+   "price": 40,
+   "regular": 75,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price $75.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o13",
+   "vendor": "ohrmen",
+   "price": 20,
+   "regular": 30,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price $30.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o14",
+   "vendor": "ohrmen",
+   "price": 70,
+   "regular": 120,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price $120.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o15",
+   "vendor": "ohrmen",
+   "price": 10,
+   "regular": 22,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price (Kehos) $22.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o16",
+   "vendor": "ohrmen",
+   "price": 13,
+   "regular": 26,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price (Kehos) $26.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o17",
+   "vendor": "ohrmen",
+   "price": 12,
+   "regular": 24,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price (Kehos) $24.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o18",
+   "vendor": "ohrmen",
+   "price": 12,
+   "regular": 24,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price (Kehos) $24.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o19",
+   "vendor": "ohrmen",
+   "price": 7,
+   "regular": 14,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price (Kehos) $14.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o20",
+   "vendor": "ohrmen",
+   "price": 10,
+   "regular": 20,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price (Kehos) $20. Title on flyer is small, confirm the exact volume.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o21",
+   "vendor": "ohrmen",
+   "price": 10,
+   "regular": 20,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price (Kehos) $20.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o22",
+   "vendor": "ohrmen",
+   "price": 7,
+   "regular": 11,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Soft cover. Flyer list price (Kehos) $11.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o23",
+   "vendor": "ohrmen",
+   "price": 22,
+   "regular": 26,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price $26.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o24",
+   "vendor": "ohrmen",
+   "price": 20,
+   "regular": 28,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price $28.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o25",
+   "vendor": "ohrmen",
+   "price": 15,
+   "regular": 18,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price $18.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o26",
+   "vendor": "ohrmen",
+   "price": 17,
+   "regular": 21,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price $21.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o27",
+   "vendor": "ohrmen",
+   "price": 8,
+   "regular": 10,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price $10. Volume count not stated.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o28",
+   "vendor": "ohrmen",
+   "price": 20,
+   "regular": 32,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "NEW. Flyer list price $32.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o29",
+   "vendor": "ohrmen",
+   "price": 14,
+   "regular": 25,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price $25.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o30",
+   "vendor": "ohrmen",
+   "price": 18,
+   "regular": 28,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "NEW. Flyer list price $28.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o31",
+   "vendor": "ohrmen",
+   "price": 10,
+   "regular": 15,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price $15.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o32",
+   "vendor": "ohrmen",
+   "price": 11,
+   "regular": 17,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price $17.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o33",
+   "vendor": "ohrmen",
+   "price": 15,
+   "regular": 27,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "NEW. Flyer list price $27.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o34",
+   "vendor": "ohrmen",
+   "price": 15,
+   "regular": 34,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Price is for each of Vol. 1 and Vol. 2. Flyer list price (Kehos) $34. Not matched to the Crown Street listing because the editions could differ.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user",
+   "unit": "vol"
+  },
+  {
+   "sefer": "o35",
+   "vendor": "ohrmen",
+   "price": 16,
+   "regular": 34,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price (Kehos) $34.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "o36",
+   "vendor": "ohrmen",
+   "price": 18,
+   "regular": 37,
+   "url": null,
+   "asOf": "2026-12-05",
+   "note": "Flyer list price (Kehos) $37.",
+   "restricted": true,
+   "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
+   "srcLabel": "Flyer from user"
   }
  ],
  "vendors": [
@@ -1709,6 +2977,17 @@
    "status": "live",
    "when": "Catalog is posted. Order per talmid. The preorder discount ended Dec 3, 2026, 3:00 PM.",
    "src": "https://yttl.org/sefer/"
+  },
+  {
+   "id": "ohrmen",
+   "name": "Ohr Menachem sale (flyer)",
+   "type": "School program",
+   "area": "Crown Heights, NY",
+   "url": null,
+   "status": "dated",
+   "restricted": true,
+   "when": "Hei Teves (5 Tevet 5787) flyer \"A sefer for every talmid\". Per the user: open only to students of Crown Heights schools. Confirm eligibility and how to order with the school.",
+   "src": "Flyer PDF from the user, Dec 5, 2026"
   },
   {
    "id": "sk890",
