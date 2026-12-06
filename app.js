@@ -1,6 +1,6 @@
 window.HF_FB={key:'AIzaSyBOGMesB7arLJa3SxAsqnMeVs1LjyZmBsI',db:'projects/my-apps-33331/databases/(default)/documents'};
 const $=s=>document.querySelector(s);const P=new URLSearchParams(location.search);let D,cat=new URLSearchParams(location.search).get('cat')||'All',q=P.get('q')||'';
-const I18={en:{h1:'Find the lowest price<br>for any sefer',ph:'Search a sefer, English or Hebrew',list:'My list',share:'Share',stores:'Stores and sales',how:'How prices get here',
+const I18={en:{h1:'Find the lowest price<br>for any sefer',ph:'Search a sefer, English or Hebrew',menu:'Menu',lg:'Language',sendsub:'Saw a sale we missed? Tell us.',back:'Back',list:'My list',share:'Share this site with a friend',stores:'Stores and sales',how:'How prices get here',
  f_intro:'Saw a Hei Teves sale or flyer we missed? Send it in. Nothing shows on the site until it is checked and approved.',k_sale:'Sale price',k_store:'Store website',k_flyer:'Flyer',k_link:'Link',k_shots:'Screenshots',ks_sale:'One sefer, one price',ks_store:'A store or school page',ks_flyer:'A photo of a sale flyer',ks_link:'A page that lists prices',ks_shots:'Price screenshots',f_files:'Photos or screenshots (up to 3)',addp:'Send a sale, flyer or link',s_need:'Fill in the missing fields.',s_sending:'Sending…',s_ok:'Thank you. We will check it before it goes live.',s_fail:'Could not send. Try again.',s_pdf:'Please send photos or screenshots, not a PDF. For a PDF, send its link.',s_big:'That image is too big. Try a smaller photo.',addlink:'Send it in',f_vendor:'Store, school or vendor',f_sefer:'Sefer name',f_price:'Sale price ($)',f_reg:'Regular price ($, optional)',f_url:'Link to the sale, store or flyer',f_note:'Dates, pickup or shipping notes',f_contact:'Your name or contact (optional, not shown)',f_send:'Send for review',
  how1:"Every price is copied from the store's own page, catalog or flyer, with the date we saw it. Stores and schools can send their list, and anyone can send a flyer. Nothing shows until it is checked.",how2:'Prices change. Confirm at checkout. Shipping, tax and pickup differ by store. This site is not run by any store.',foot:'Hei Teves 5787 · Tuesday, December 15, 2026',
  all:'All categories',sets:'Sets and bundles',day:'Day',auto:'Auto',night:'Night',n:(n,d)=>`${n} sefarim · prices checked ${d}`,
@@ -13,7 +13,7 @@ const I18={en:{h1:'Find the lowest price<br>for any sefer',ph:'Search a sefer, E
  days:n=>n>1?`${n} days to Hei Teves · Tue, Dec 15`:n===1?'Hei Teves is tomorrow':n===0?'Hei Teves is today':'Hei Teves 5787 has passed',
  cats:{},pt:'Share my list',psave:'Share or save',pclose:'Back',ptitle:'My Hei Teves list',pfoot:'Before shipping and tax. Hei Teves Finder',pcomb:'Total',linkcp:'Link copied',submitprev:'Preview only: submissions open when the site goes live.',thanks:'Thank you. We will check it and add it.',fail:'Could not send. Try again.',
  mm:'Mode'},
-he:{h1:'מצאו את המחיר הזול ביותר<br>לכל ספר',ph:'חפשו ספר, באנגלית או בעברית',list:'הרשימה שלי',share:'שיתוף',stores:'חנויות ומכירות',how:'מאיפה המחירים',
+he:{h1:'מצאו את המחיר הזול ביותר<br>לכל ספר',ph:'חפשו ספר, באנגלית או בעברית',menu:'תפריט',lg:'שפה',sendsub:'ראיתם מבצע שחסר? ספרו לנו.',back:'חזרה',list:'הרשימה שלי',share:'שיתוף האתר עם חבר',stores:'חנויות ומכירות',how:'מאיפה המחירים',
  f_intro:'ראיתם מבצע או מודעה שחסרים אצלנו? שלחו אותם. שום דבר לא מופיע באתר עד שנבדק ומאושר.',k_sale:'מחיר מבצע',k_store:'אתר חנות',k_flyer:'מודעה',k_link:'קישור',k_shots:'צילומי מסך',ks_sale:'ספר אחד, מחיר אחד',ks_store:'עמוד של חנות או מוסד',ks_flyer:'תמונה של מודעת מבצע',ks_link:'עמוד עם מחירים',ks_shots:'צילומי מסך של מחירים',f_files:'תמונות או צילומי מסך (עד 3)',addp:'שלחו מבצע, מודעה או קישור',s_need:'יש למלא את השדות החסרים.',s_sending:'שולח…',s_ok:'תודה. נבדוק לפני שזה עולה.',s_fail:'השליחה נכשלה. נסו שוב.',s_pdf:'נא לשלוח תמונות או צילומי מסך ולא PDF. ל־PDF שלחו קישור.',s_big:'התמונה גדולה מדי. נסו תמונה קטנה יותר.',addlink:'שלחו',f_vendor:'חנות, מוסד או ספק',f_sefer:'שם הספר',f_price:'מחיר מבצע ($)',f_reg:'מחיר רגיל ($, לא חובה)',f_url:'קישור למבצע, לחנות או למודעה',f_note:'תאריכים, איסוף או משלוח',f_contact:'השם או הפרטים שלכם (לא חובה, לא מוצג)',f_send:'שליחה לבדיקה',
  how1:'כל מחיר מועתק מהאתר, הקטלוג או המודעה של החנות עצמה, עם התאריך שבו ראינו אותו. חנויות ומוסדות יכולים לשלוח את הרשימה שלהם, וכל אחד יכול לשלוח מודעה. שום דבר לא מופיע עד שנבדק.',how2:'מחירים משתנים. בדקו בקופה. משלוח, מס ואיסוף שונים בכל חנות. האתר אינו מופעל על ידי אף חנות.',foot:'הי תבת תשפ״ז · יום שלישי, 15 בדצמבר 2026',
  all:'כל הקטגוריות',sets:'סטים וחבילות',day:'יום',auto:'אוטו',night:'לילה',n:(n,d)=>`${n} ספרים · מחירים נבדקו ב־${d}`,
@@ -113,15 +113,15 @@ function chips(){const L=T();const cs=['All',...new Set(D.sefarim.map(s=>s.cat))
 function applyLang(){const L=T();document.documentElement.lang=lang;document.documentElement.dir=lang==='he'?'rtl':'ltr';
  document.querySelectorAll('[data-i18n]').forEach(e=>{const k=e.dataset.i18n;if(L[k]!==undefined)e.innerHTML=L[k]});
  document.querySelectorAll('[data-i18n-ph]').forEach(e=>e.placeholder=L[e.dataset.i18nPh]);
- $('#lang').textContent=lang==='he'?'English':'עברית';$('#share').textContent=L.share;applyMode();
+ $('#lang').dataset.v=lang==='he'?1:0;$('#share').textContent=L.share;applyMode();
  if(D){$('#count').textContent=L.days(Math.ceil((new Date('2026-12-15T00:00:00-05:00')-new Date())/864e5));chips();vendors();render();if($('#sheet').classList.contains('open'))sheet()}else fab0()}
 function fab0(){$('#listbtn').textContent=T().list}
 $('#q').value=q;
 $('#listbtn').onclick=sheet;$('#sheet').onclick=e=>{if(e.target.id==='sheet')e.target.classList.remove('open')};
 $('#q').oninput=e=>{q=e.target.value;$('#clear').hidden=!q;render()};$('#clear').onclick=()=>{q='';$('#q').value='';$('#clear').hidden=true;render()};$('#clear').hidden=!q;
 const modes=['auto','day','night'];let m=P.get('mode')||localStorage.hf_mode||'day';
-function applyMode(){const t=m==='auto'?(matchMedia('(prefers-color-scheme:dark)').matches?'night':'day'):m;document.documentElement.dataset.theme=t;$('#mode').textContent=T()[m]}
-$('#mode').onclick=()=>{m=modes[(modes.indexOf(m)+1)%3];localStorage.hf_mode=m;applyMode()};
+function applyMode(){const t=m==='auto'?(matchMedia('(prefers-color-scheme:dark)').matches?'night':'day'):m;document.documentElement.dataset.theme=t;$('#mode').dataset.v=t==='night'?1:0}
+$('#mode').onclick=()=>{m=document.documentElement.dataset.theme==='night'?'day':'night';localStorage.hf_mode=m;applyMode()};
 $('#lang').onclick=()=>{lang=lang==='he'?'en':'he';localStorage.hf_lang=lang;applyLang()};
 $('#share').onclick=async()=>{const d={title:'Hei Teves Finder',text:'Compare Hei Teves sefarim sale prices in one place',url:location.href};try{navigator.share?await navigator.share(d):(await navigator.clipboard.writeText(d.url),alert(T().linkcp))}catch(e){}};
 async function loadApproved(d){ // prices the owner approved in the dashboard (public read, owner write)
@@ -134,7 +134,7 @@ async function loadApproved(d){ // prices the owner approved in the dashboard (p
     if(ex)vid=ex.id;else{vid='c_'+vn.toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,40);d.vendors.push({id:vid,name:vn,type:'Sent in and checked',area:'',status:'listed',when:'Prices sent in and checked by the site owner.'})}}
    const url=String(v(f.url)||'');const reg=v(f.regular);
    d.offers.push({sefer:sid,vendor:vid,price,regular:reg>0?reg:null,url:/^https?:\/\//.test(url)?url:'',asOf:String(v(f.asOf)||'').slice(0,10)||d.updated,note:String(v(f.note)||'').slice(0,200),srcLabel:'sent in, checked by owner'})})}catch(e){}}
-fetch('data/prices.json').then(r=>r.json()).then(async d=>{await loadApproved(d);D=d;D.vendors=D.vendors.filter(v=>v.status!=='watch'||D.offers.some(o=>o.vendor===v.id));applyLang();if(P.get('stores'))setTimeout(()=>$('#stores').scrollIntoView(),400);if(P.get('open'))setTimeout(sheet,300);if(P.get('pic')){setTimeout(()=>{const sf=Object.fromEntries(D.sefarim.map(s=>[s.id,s]));pictureView(totals(),sf,vmap());$('#sheet').classList.add('open')},300)}});
+fetch('data/prices.json').then(r=>r.json()).then(async d=>{await loadApproved(d);D=d;D.vendors=D.vendors.filter(v=>v.status!=='watch'||D.offers.some(o=>o.vendor===v.id));applyLang();if(P.get('stores'))setTimeout(()=>openPanel('stores'),400);if(P.get('menu'))setTimeout(()=>openMenu(true),400);if(P.get('page'))setTimeout(()=>openPanel(P.get('page')),400);if(P.get('open'))setTimeout(sheet,300);if(P.get('pic')){setTimeout(()=>{const sf=Object.fromEntries(D.sefarim.map(s=>[s.id,s]));pictureView(totals(),sf,vmap());$('#sheet').classList.add('open')},300)}});
 
 // Photo zoom: tap any sefer picture to see it large
 (function(){let lb;
@@ -148,4 +148,19 @@ fetch('data/prices.json').then(r=>r.json()).then(async d=>{await loadApproved(d)
  document.addEventListener('click',e=>{const p=e.target.closest&&e.target.closest('.zoomable');if(!p)return;e.preventDefault();e.stopPropagation();open(p.dataset.s)},true);
  document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
  if(P.get('zoom'))setTimeout(()=>open(P.get('zoom')),600)})();
-if(P.get('submit'))setTimeout(()=>{const d=document.getElementById('submit');const k=document.querySelector(`#kinds [data-k="${P.get('submit')}"]`);if(k)k.click();d.scrollIntoView()},700);
+if(P.get('submit'))setTimeout(()=>{openPanel('submit');const k=document.querySelector(`#kinds [data-k="${P.get('submit')}"]`);if(k)k.click()},700);
+
+// menu drawer and full-screen pages
+function openMenu(o){$('#drawer').classList.toggle('open',o);$('#scrim').hidden=!o;$('#menubtn').setAttribute('aria-expanded',o);$('#drawer').setAttribute('aria-hidden',!o)}
+function openPanel(id){openMenu(false);document.querySelectorAll('.panel.show').forEach(p=>p.classList.remove('show'));const p=document.getElementById(id);if(!p)return;p.classList.add('show');p.scrollTop=0;document.body.classList.add('lock')}
+function closePanel(){document.querySelectorAll('.panel.show').forEach(p=>p.classList.remove('show'));document.body.classList.remove('lock')}
+window.openPanel=openPanel;
+document.querySelectorAll('.panel').forEach(p=>{const b=document.createElement('button');b.className='pback';b.type='button';b.onclick=closePanel;p.prepend(b)});
+function pbl(){document.querySelectorAll('.pback').forEach(b=>b.textContent=(lang==='he'?'→ ':'← ')+T().back)}
+const _al=applyLang;applyLang=function(){_al();pbl()};
+$('#menubtn').onclick=()=>openMenu(!$('#drawer').classList.contains('open'));$('#dclose').onclick=$('#scrim').onclick=()=>openMenu(false);
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-p]');if(!b)return;const p=b.dataset.p;if(p==='list'){openMenu(false);sheet()}else openPanel(p)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){openMenu(false);closePanel()}});
+pbl();
+
+$('#listbtn').addEventListener('click',()=>openMenu(false));

@@ -41,5 +41,5 @@
     msg.textContent=T('sending');
     fetch(URL_,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({writes:[{update:{name:FB.db+'/heiTevesSubmissions/'+rid(),fields:fields},updateTransforms:[{fieldPath:'t',setToServerValue:'REQUEST_TIME'}],currentDocument:{exists:false}}]})})
      .then(function(r){if(!r.ok)throw 0;form.reset();imgs=[];document.getElementById('thumbs').innerHTML='';setKind('sale');msg.textContent=T('ok')}).catch(function(){msg.textContent=T('fail')})});
-  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-open]');if(!a)return;e.preventDefault();document.getElementById('submit').scrollIntoView({behavior:'smooth',block:'start'})});
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-open]');if(!a)return;e.preventDefault();window.openPanel&&window.openPanel('submit')});
 })();

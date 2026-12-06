@@ -7,14 +7,21 @@
 <link rel="stylesheet" href="style.css">
 </head><body>
 <header class="top">
+  <button id="menubtn" class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
   <div class="word">Hei Teves <span>Finder</span></div>
-  <nav>
-    <button id="listbtn" class="lnk">My list</button>
-    <button id="lang" class="lnk">עברית</button>
-    <button id="mode" class="lnk">Day</button>
-    <button id="share" class="lnk">Share</button>
-  </nav>
 </header>
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="dh"><b data-i18n="menu">Menu</b><button class="x" id="dclose" aria-label="Close">×</button></div>
+  <button class="mi" data-p="stores" data-i18n="stores">Stores and sales</button>
+  <button class="mi strong" data-p="submit" data-i18n="addp">Send a sale, flyer or link</button>
+  <button class="mi" id="listbtn">My list</button>
+  <button class="mi" data-p="how" data-i18n="how">How prices get here</button>
+  <div class="ds"></div>
+  <div class="swrow"><span class="swl" data-i18n="lg">Language</span><button id="lang" class="sw" role="switch" dir="ltr" data-v="0"><b>English</b><b>עברית</b></button></div>
+  <div class="swrow"><span class="swl" data-i18n="mm">Mode</span><button id="mode" class="sw" role="switch" dir="ltr" data-v="0"><b data-i18n="day">Day</b><b data-i18n="night">Night</b></button></div>
+  <button id="share" class="mi">Share this site with a friend</button>
+</aside>
 <main>
   <section class="hero">
     <p class="date" id="count"></p>
@@ -22,11 +29,12 @@
     <div class="search"><input id="q" type="search" placeholder="Search a sefer, English or Hebrew" data-i18n-ph="ph" autocomplete="off" aria-label="Search"><button id="clear" hidden aria-label="Clear">×</button></div>
     <div class="filters"><select id="cat" aria-label="Category"></select></div>
     <p class="meta" id="meta"></p>
+    <button class="sendbar" data-p="submit"><b data-i18n="addp">Send a sale, flyer or link</b><span data-i18n="sendsub">Saw a sale we missed? Tell us.</span></button>
   </section>
 
   <div id="results"></div>
 
-  <section class="block">
+  <section class="block" id="pages">
     <section id="stores" class="panel">
       <h2 data-i18n="stores">Stores and sales</h2>
       <div id="vendors"></div>
