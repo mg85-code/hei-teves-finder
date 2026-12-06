@@ -9,7 +9,8 @@ Compare Hei Teves sefarim sale prices across stores, schools and vendors. Static
 - `index.html`, `app.js`, `style.css`: the site.
 - `data/prices.json`: all sefarim, stores and prices. Every price should carry its source and the date it was seen.
 - `integrations.js`: page-view counter and the "Add a sale price" form backend. Loaded by `index.html`. Keep it separate from `app.js`.
-- `integrate.py`: re-adds the `integrations.js` script tag if `index.html` is replaced. Run `python3 integrate.py`.
+- `feedback.js`: the floating feedback chat (text + voice note), same as the other apps. Self-contained, injects its own button and styles. Writes to the Firestore `feedback` collection with the `[Hei Teves] ` prefix; the owner's My Apps shows it with its own badge.
+- `integrate.py`: re-adds the `integrations.js` and `feedback.js` script tags if `index.html` is replaced. Run `python3 integrate.py`.
 
 ## Integrations (free Firebase Spark project `my-apps-33331`)
 - Page views: one anonymous write per page per browser session to the Firestore collection `pageViews` (fields: `site`="hei-teves", `path`, `t`). Shown on the owner's My Apps Visits page.
