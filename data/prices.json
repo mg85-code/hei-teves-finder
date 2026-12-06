@@ -1,0 +1,1784 @@
+{
+ "updated": "2026-12-05",
+ "sefarim": [
+  {
+   "id": "y1",
+   "he": "סידור חזן",
+   "en": "Siddur Chazzan Size",
+   "cat": "Siddur & Tehillim"
+  },
+  {
+   "id": "y2",
+   "he": "סידור גדול",
+   "en": "Siddur Large Size",
+   "cat": "Siddur & Tehillim"
+  },
+  {
+   "id": "y3",
+   "he": "סידור בינוני",
+   "en": "Siddur Medium Size",
+   "cat": "Siddur & Tehillim"
+  },
+  {
+   "id": "y4",
+   "he": "סידור קטן כריכה רכה",
+   "en": "Siddur Small Size, Soft Cover",
+   "cat": "Siddur & Tehillim"
+  },
+  {
+   "id": "y5",
+   "he": "מנחה מעריב",
+   "en": "Mincha Maariv Siddur",
+   "cat": "Siddur & Tehillim"
+  },
+  {
+   "id": "y6",
+   "he": "תהלים חזן",
+   "en": "Tehillim Chazzan Size",
+   "cat": "Siddur & Tehillim"
+  },
+  {
+   "id": "y7",
+   "he": "תהלים גדול",
+   "en": "Tehillim Large Size",
+   "cat": "Siddur & Tehillim"
+  },
+  {
+   "id": "y8",
+   "he": "תהלים בינוני",
+   "en": "Tehillim Medium Size",
+   "cat": "Siddur & Tehillim"
+  },
+  {
+   "id": "y9",
+   "he": "תהלים כיס",
+   "en": "Tehillim Mini Pocket Size",
+   "cat": "Siddur & Tehillim"
+  },
+  {
+   "id": "y10",
+   "he": "חתת אנגלית גדול",
+   "en": "English Chitas, Large Size",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y11",
+   "he": "חתת אנגלית קטן",
+   "en": "English Chitas, Medium Size",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y12",
+   "he": "חתת גדול",
+   "en": "Chitas Large Size",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y13",
+   "he": "חתת בינוני",
+   "en": "Chitas Medium Size",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y14",
+   "he": "חומש אידיש אורי וישעי - סט ה' כרכים",
+   "en": "Yiddish Chumash, Ori Veyishei (5-Volume Set)",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y15",
+   "he": "חומש מאירת עינים - סט ה' כרכים",
+   "en": "Chumash Meiras Einayim (Red, 5-Volume Set)",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y16",
+   "he": "נ\"ך מקראות גדולות מיר",
+   "en": "Nach Mikraos Gedolos (Mir Set)",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y17",
+   "he": "נ\"ך אידיש - יש אם למקרא",
+   "en": "Yiddish Nach, Yesh Eim LaMikra (Set)",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y18",
+   "he": "משניות אידיש - פירושה המשולשת",
+   "en": "Yiddish Mishnayos, Peirusha HaMeshuleshes",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y19",
+   "he": "משניות אידיש - משנת יהודה",
+   "en": "Yiddish Mishnayos, Mishnas Yehuda",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y20",
+   "he": "משניות פאר המקרא - ג' כרכים",
+   "en": "Mishnayos Pe’er HaMikra (3-Volume Set)",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y21",
+   "he": "חומש כיס - סט ה' כרכים",
+   "en": "Pocket Chumash (5-Volume Set)",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y22",
+   "he": "משניות פאר המקרא כיס - ו' כרכים",
+   "en": "Pocket Mishnayos Pe’er HaMikra (6-Volume Set)",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y23",
+   "he": "שניים מקרא ואחד תרגום כיס - ה' כרכים",
+   "en": "Pocket Shnayim Mikra V’Echad Targum (5-Volume Set)",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y24",
+   "he": "מבוא לתלמוד",
+   "en": "Introduction to Gemara",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y25",
+   "he": "משניות כרך אחד",
+   "en": "Mishnayos in One Volume",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y26",
+   "he": "שניים מקרא ואחד תרגום - ב' כרכים",
+   "en": "Shnayim Mikra V’Echad Targum (2-Volume Set)",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y27",
+   "he": "משניות מבוארת עם ציורים - מועד קטן",
+   "en": "Mishnayos with Pictures – Moed Katan",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y28",
+   "he": "משניות מבוארת עם ציורים - שקלים",
+   "en": "Mishnayos with Pictures – Shekalim",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y29",
+   "he": "משניות מבוארת עם ציורים - ברכות",
+   "en": "Mishnayos with Pictures – Brachos",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y30",
+   "he": "משניות מבוארת עם ציורים - תענית",
+   "en": "Mishnayos with Pictures – Taanis",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y31",
+   "he": "משניות מבוארת עם ציורים - חגיגה",
+   "en": "Mishnayos with Pictures – Chagigah",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y32",
+   "he": "משניות מבוארת עם ציורים - מגילה",
+   "en": "Mishnayos with Pictures – Megillah",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y33",
+   "he": "משניות מבוארת עם ציורים - סוכה",
+   "en": "Mishnayos with Pictures – Sukkah",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y34",
+   "he": "משניות מבוארת עם ציורים - ראש השנה",
+   "en": "Mishnayos with Pictures – Rosh Hashanah",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y35",
+   "he": "משניות מבוארת עם ציורים - ביצה",
+   "en": "Mishnayos with Pictures – Beitzah",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y36",
+   "he": "משניות מבוארת עם ציורים - שבת",
+   "en": "Mishnayos with Pictures – Shabbos",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y37",
+   "he": "משניות מבוארת עם ציורים - פסחים",
+   "en": "Mishnayos with Pictures – Pesachim",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y38",
+   "he": "משניות מבוארת עם ציורים - יומא",
+   "en": "Mishnayos with Pictures – Yoma",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y39",
+   "he": "תניא גדול - קהת",
+   "en": "Tanya Large Size (Kehos)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y40",
+   "he": "תניא בינוני - היכל מנחם",
+   "en": "Tanya Medium Size (Heichal Menachem)",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y41",
+   "he": "תניא מיני",
+   "en": "Tanya Mini Pocket Size",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y42",
+   "he": "תניא השלם",
+   "en": "Tanya HaShalem",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y43",
+   "he": "לקוטי תורה - תורה אור סט",
+   "en": "Likkutei Torah and Torah Ohr Set",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y44",
+   "he": "דער רבי רעדט צו קינדער- אידיש סט",
+   "en": "Der Rebbe Redt Tzu Kinder (Yiddish Set)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y45",
+   "he": "דער רבי רעדט צו קינדער- אנגלית סט",
+   "en": "The Rebbe Speaks to Children (English Set)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y46",
+   "he": "ספר המאמרים מלוקט מנוקד",
+   "en": "Sefer HaMaamarim Melukat (Menukad)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y47",
+   "he": "א ברכה מיט טעם - אנגלית",
+   "en": "A Bracha Mit Taam (English)",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "y48",
+   "he": "א ברכה מיט טעם - אידיש",
+   "en": "A Bracha Mit Taam (Yiddish)",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "y49",
+   "he": "א גוט שבת - ל\"ט מלאכות - אנגלית",
+   "en": "A Gut Shabbos – 39 Melachos (English)",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "y50",
+   "he": "א גוט שבת - ל\"ט מלאכות - אידיש",
+   "en": "A Gut Shabbos – 39 Melachos (Yiddish)",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "y51",
+   "he": "א גוט שבת - מוקצה - אנגלית",
+   "en": "A Gut Shabbos – Muktzah (English)",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "y52",
+   "he": "א גוט שבת - מוקצה - אידיש",
+   "en": "A Gut Shabbos – Muktzah (Yiddish)",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "y53",
+   "he": "רמבם כיס 8 כרכים",
+   "en": "Pocket Rambam (8-Volume Set)",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y54",
+   "he": "רמבם כרך אחד",
+   "en": "Rambam in One Volume",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y55",
+   "he": "הבית היהודי - אנגלית",
+   "en": "The Jewish Home (English, 2-Volume Set)",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "y56",
+   "he": "ילקוט בר מצוה - אנגלית",
+   "en": "Yalkut Bar Mitzvah (English)",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "y57",
+   "he": "יהדות בוך 5",
+   "en": "Yahadus Book 5",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "y58",
+   "he": "יהדות בוך 4",
+   "en": "Yahadus Book 4",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "y59",
+   "he": "יהדות בוך 3",
+   "en": "Yahadus Book 3",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "y60",
+   "he": "יהדות בוך 2",
+   "en": "Yahadus Book 2",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "y61",
+   "he": "יהדות בוך 1",
+   "en": "Yahadus Book 1",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "y62",
+   "he": "קיצור שולחן ערוך",
+   "en": "Kitzur Shulchan Aruch",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y63",
+   "he": "שולחן ערוך סט - ז' כרכים",
+   "en": "Shulchan Aruch (7-Volume Set)",
+   "cat": "Torah & Halacha"
+  },
+  {
+   "id": "y64",
+   "he": "כתר שם טוב (בעל שם טוב)",
+   "en": "Keser Shem Tov (Baal Shem Tov)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y65",
+   "he": "אור תורה (מגיד)",
+   "en": "Ohr Torah (Maggid)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y66",
+   "he": "סידור עם דא\"ח (אלטער רבי)",
+   "en": "Siddur Im Dach (Alter Rebbe)",
+   "cat": "Siddur & Tehillim"
+  },
+  {
+   "id": "y67",
+   "he": "בד קודש (מיטעלער רבי)",
+   "en": "Bad Kodesh (Mitteler Rebbe)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y68",
+   "he": "דרך חיים (מיטעלער רבי)",
+   "en": "Derech Chaim (Mitteler Rebbe)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y69",
+   "he": "דרך מצותיך (צמח צדק)",
+   "en": "Derech Mitzvosecha (Tzemach Tzedek)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y70",
+   "he": "ספר התולדות מהר\"ש (רבי מהר\"ש)",
+   "en": "Sefer HaToldos Maharash (Rebbe Maharash)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y71",
+   "he": "מאמר איתא במדרש תהלים אנגלית (רבי מהר\"ש)",
+   "en": "Maamar Isa B’Midrash Tehillim (English, Rebbe Maharash)",
+   "cat": "Siddur & Tehillim"
+  },
+  {
+   "id": "y72",
+   "he": "קונטרס ומעין - אנגלית (רש\"ב)",
+   "en": "Overcoming Folly (English, Rebbe Rashab)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y73",
+   "he": "קונטרס החלצו (רש\"ב)",
+   "en": "Kuntres Heichaltzu (Rebbe Rashab)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y74",
+   "he": "קונטרס התפלה (רש\"ב)",
+   "en": "Kuntres HaTefillah (Rebbe Rashab)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y75",
+   "he": "קונטרס חנוך לנער (רש\"ב)",
+   "en": "Kuntres Chanoch LaNaar (Rebbe Rashab)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y76",
+   "he": "קונטרס העבודה (רש\"ב)",
+   "en": "Kuntres HaAvodah (Rebbe Rashab)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y77",
+   "he": "קונטרס עץ החיים (רש\"ב)",
+   "en": "Kuntres Eitz HaChaim (Rebbe Rashab)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y78",
+   "he": "קונטרס ומעין (רש\"ב)",
+   "en": "Kuntres U’Maayan (Rebbe Rashab)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y79",
+   "he": "ספר המאמרים אידיש (פריערדיקער רבי)",
+   "en": "Sefer HaMaamarim Yiddish (Frierdiker Rebbe)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y80",
+   "he": "לקוטי דיבורים (פריערדיקער רבי)",
+   "en": "Likkutei Dibburim (Frierdiker Rebbe)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y81",
+   "he": "לקוטי דיבורים אנגלית (פריערדיקער רבי)",
+   "en": "Likkutei Dibburim (English, 5-Volume Set)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y82",
+   "he": "לקוטי לוי יצחק סט (ר' לוי'ק)",
+   "en": "Likkutei Levi Yitzchok Set (Reb Levik)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y83",
+   "he": "",
+   "en": "The English Letters",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y84",
+   "he": "בשורת הגאולה אידיש (רבי)",
+   "en": "Besuras HaGeulah (Yiddish, the Rebbe)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y85",
+   "he": "ספר המאמרים גאולה ומשיח (רבי)",
+   "en": "Sefer HaMaamarim Geulah U’Moshiach (the Rebbe)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y86",
+   "he": "היום יום כיס",
+   "en": "Hayom Yom, Compact Size",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y87",
+   "he": "היום יום אנגלית",
+   "en": "Tackling Life’s Tasks (Hayom Yom, Compact English Edition)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y88",
+   "he": "",
+   "en": "Alter Rebbe",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y89",
+   "he": "",
+   "en": "Mittleer Rebbe",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y90",
+   "he": "",
+   "en": "Tzemach Tzedek",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y91",
+   "he": "",
+   "en": "Reb Pinchas Reizes",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y92",
+   "he": "",
+   "en": "Reb Hillel Paritcher",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y93",
+   "he": "",
+   "en": "Reb Binyomin Kletzker",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y94",
+   "he": "",
+   "en": "The Shpoler Zeide",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "y95",
+   "he": "",
+   "en": "The Brothers of Slavita",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "y96",
+   "he": "",
+   "en": "Hei Teves — Didan Notzach",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "y97",
+   "he": "",
+   "en": "To Know and To Care - 2 Volume Set",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "y98",
+   "he": "",
+   "en": "Touching A City's Soul: Bikkur Chicago",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "y99",
+   "he": "",
+   "en": "Life Stories of Chassidim",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "y100",
+   "he": "",
+   "en": "The Rebbe Maharash - A Biography",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y101",
+   "he": "",
+   "en": "A Prince in Prison",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "y102",
+   "he": "",
+   "en": "Dawn of Chassidus 2 Vol Set",
+   "cat": "English & biographies"
+  },
+  {
+   "id": "y103",
+   "he": "פון ליובאוויטשער רבי'נס הויף",
+   "en": "Fun Lubavitcher Rebbens Hoif",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y104",
+   "he": "ליובאוויטשער רבי'נס זכרונות - אידיש",
+   "en": "Lubavitcher Rebbe’s Zichronos (Yiddish)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y105",
+   "he": "Lubavitcher Rebbe’s Memoirs",
+   "en": "English",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y106",
+   "he": "ללא מורא - ר' לוי'ק",
+   "en": "Lelo Mora (Reb Levik)",
+   "cat": "Chassidus & the Rebbe"
+  },
+  {
+   "id": "y107",
+   "he": "",
+   "en": "Tzedakah Box Stainless Steel w/ Marble Design",
+   "cat": "Gifts & pushkas"
+  },
+  {
+   "id": "y108",
+   "he": "",
+   "en": "Tzedakah Box Wood Blue",
+   "cat": "Gifts & pushkas"
+  },
+  {
+   "id": "y109",
+   "he": "",
+   "en": "Paint Your Own Tzedaka Box",
+   "cat": "Gifts & pushkas"
+  },
+  {
+   "id": "y110",
+   "he": "",
+   "en": "Wave Tzedakah Box",
+   "cat": "Gifts & pushkas"
+  },
+  {
+   "id": "y112",
+   "he": "",
+   "en": "Tzedakah Box Yerushalayim",
+   "cat": "Gifts & pushkas"
+  },
+  {
+   "id": "y114",
+   "he": "",
+   "en": "Tzedakah Bag Leather Look",
+   "cat": "Gifts & pushkas"
+  },
+  {
+   "id": "sk",
+   "he": "סיכות קודש - סט שלם",
+   "en": "Sichos Kodesh, complete set (5710-5741)",
+   "cat": "Chassidus & the Rebbe"
+  }
+ ],
+ "offers": [
+  {
+   "sefer": "y1",
+   "vendor": "crownst",
+   "price": 19.5,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #1. Order per child through the school."
+  },
+  {
+   "sefer": "y2",
+   "vendor": "crownst",
+   "price": 14.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #2. Order per child through the school."
+  },
+  {
+   "sefer": "y3",
+   "vendor": "crownst",
+   "price": 10.5,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #3. Order per child through the school."
+  },
+  {
+   "sefer": "y4",
+   "vendor": "crownst",
+   "price": 8.5,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #4. Order per child through the school."
+  },
+  {
+   "sefer": "y5",
+   "vendor": "crownst",
+   "price": 2.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #5. Order per child through the school."
+  },
+  {
+   "sefer": "y6",
+   "vendor": "crownst",
+   "price": 13.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #6. Order per child through the school."
+  },
+  {
+   "sefer": "y7",
+   "vendor": "crownst",
+   "price": 10.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #7. Order per child through the school."
+  },
+  {
+   "sefer": "y8",
+   "vendor": "crownst",
+   "price": 7.5,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #8. Order per child through the school."
+  },
+  {
+   "sefer": "y9",
+   "vendor": "crownst",
+   "price": 2.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #9. Order per child through the school."
+  },
+  {
+   "sefer": "y10",
+   "vendor": "crownst",
+   "price": 42.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #10. Order per child through the school."
+  },
+  {
+   "sefer": "y11",
+   "vendor": "crownst",
+   "price": 30.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #11. Order per child through the school."
+  },
+  {
+   "sefer": "y12",
+   "vendor": "crownst",
+   "price": 27.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #12. Order per child through the school."
+  },
+  {
+   "sefer": "y13",
+   "vendor": "crownst",
+   "price": 18.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #13. Order per child through the school."
+  },
+  {
+   "sefer": "y14",
+   "vendor": "crownst",
+   "price": 160.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #14. Order per child through the school."
+  },
+  {
+   "sefer": "y15",
+   "vendor": "crownst",
+   "price": 46.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #15. Order per child through the school."
+  },
+  {
+   "sefer": "y16",
+   "vendor": "crownst",
+   "price": 150.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #16. Order per child through the school."
+  },
+  {
+   "sefer": "y17",
+   "vendor": "crownst",
+   "price": 155.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #17. Order per child through the school."
+  },
+  {
+   "sefer": "y18",
+   "vendor": "crownst",
+   "price": 210.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #18. Order per child through the school."
+  },
+  {
+   "sefer": "y19",
+   "vendor": "crownst",
+   "price": 260.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #19. Order per child through the school."
+  },
+  {
+   "sefer": "y20",
+   "vendor": "crownst",
+   "price": 35.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #20. Order per child through the school."
+  },
+  {
+   "sefer": "y21",
+   "vendor": "crownst",
+   "price": 15.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #21. Order per child through the school."
+  },
+  {
+   "sefer": "y22",
+   "vendor": "crownst",
+   "price": 13.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #22. Order per child through the school."
+  },
+  {
+   "sefer": "y23",
+   "vendor": "crownst",
+   "price": 13.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #23. Order per child through the school."
+  },
+  {
+   "sefer": "y24",
+   "vendor": "crownst",
+   "price": 23.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #24. Order per child through the school."
+  },
+  {
+   "sefer": "y25",
+   "vendor": "crownst",
+   "price": 25.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #25. Order per child through the school."
+  },
+  {
+   "sefer": "y26",
+   "vendor": "crownst",
+   "price": 26.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #26. Order per child through the school."
+  },
+  {
+   "sefer": "y27",
+   "vendor": "crownst",
+   "price": 22.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #27. Order per child through the school."
+  },
+  {
+   "sefer": "y28",
+   "vendor": "crownst",
+   "price": 22.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #28. Order per child through the school."
+  },
+  {
+   "sefer": "y29",
+   "vendor": "crownst",
+   "price": 22.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #29. Order per child through the school."
+  },
+  {
+   "sefer": "y30",
+   "vendor": "crownst",
+   "price": 22.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #30. Order per child through the school."
+  },
+  {
+   "sefer": "y31",
+   "vendor": "crownst",
+   "price": 22.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #31. Order per child through the school."
+  },
+  {
+   "sefer": "y32",
+   "vendor": "crownst",
+   "price": 22.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #32. Order per child through the school."
+  },
+  {
+   "sefer": "y33",
+   "vendor": "crownst",
+   "price": 22.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #33. Order per child through the school."
+  },
+  {
+   "sefer": "y34",
+   "vendor": "crownst",
+   "price": 22.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #34. Order per child through the school."
+  },
+  {
+   "sefer": "y35",
+   "vendor": "crownst",
+   "price": 22.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #35. Order per child through the school."
+  },
+  {
+   "sefer": "y36",
+   "vendor": "crownst",
+   "price": 30.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #36. Order per child through the school."
+  },
+  {
+   "sefer": "y37",
+   "vendor": "crownst",
+   "price": 22.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #37. Order per child through the school."
+  },
+  {
+   "sefer": "y38",
+   "vendor": "crownst",
+   "price": 22.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #38. Order per child through the school."
+  },
+  {
+   "sefer": "y39",
+   "vendor": "crownst",
+   "price": 12.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #39. Order per child through the school."
+  },
+  {
+   "sefer": "y40",
+   "vendor": "crownst",
+   "price": 8.5,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #40. Order per child through the school."
+  },
+  {
+   "sefer": "y41",
+   "vendor": "crownst",
+   "price": 6.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #41. Order per child through the school."
+  },
+  {
+   "sefer": "y42",
+   "vendor": "crownst",
+   "price": 15.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #42. Order per child through the school."
+  },
+  {
+   "sefer": "y43",
+   "vendor": "crownst",
+   "price": 46.5,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #43. Order per child through the school."
+  },
+  {
+   "sefer": "y44",
+   "vendor": "crownst",
+   "price": 45.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #44. Order per child through the school."
+  },
+  {
+   "sefer": "y45",
+   "vendor": "crownst",
+   "price": 45.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #45. Order per child through the school."
+  },
+  {
+   "sefer": "y46",
+   "vendor": "crownst",
+   "price": 75.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #46. Order per child through the school."
+  },
+  {
+   "sefer": "y47",
+   "vendor": "crownst",
+   "price": 25.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #47. Order per child through the school."
+  },
+  {
+   "sefer": "y48",
+   "vendor": "crownst",
+   "price": 25.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #48. Order per child through the school."
+  },
+  {
+   "sefer": "y49",
+   "vendor": "crownst",
+   "price": 25.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #49. Order per child through the school."
+  },
+  {
+   "sefer": "y50",
+   "vendor": "crownst",
+   "price": 25.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #50. Order per child through the school."
+  },
+  {
+   "sefer": "y51",
+   "vendor": "crownst",
+   "price": 25.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #51. Order per child through the school."
+  },
+  {
+   "sefer": "y52",
+   "vendor": "crownst",
+   "price": 25.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #52. Order per child through the school."
+  },
+  {
+   "sefer": "y53",
+   "vendor": "crownst",
+   "price": 70.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #53. Order per child through the school."
+  },
+  {
+   "sefer": "y54",
+   "vendor": "crownst",
+   "price": 35.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #54. Order per child through the school."
+  },
+  {
+   "sefer": "y55",
+   "vendor": "crownst",
+   "price": 31.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #55. Order per child through the school."
+  },
+  {
+   "sefer": "y56",
+   "vendor": "crownst",
+   "price": 13.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #56. Order per child through the school."
+  },
+  {
+   "sefer": "y57",
+   "vendor": "crownst",
+   "price": 40.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #57. Order per child through the school."
+  },
+  {
+   "sefer": "y58",
+   "vendor": "crownst",
+   "price": 40.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #58. Order per child through the school."
+  },
+  {
+   "sefer": "y59",
+   "vendor": "crownst",
+   "price": 40.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #59. Order per child through the school."
+  },
+  {
+   "sefer": "y60",
+   "vendor": "crownst",
+   "price": 40.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #60. Order per child through the school."
+  },
+  {
+   "sefer": "y61",
+   "vendor": "crownst",
+   "price": 40.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #61. Order per child through the school."
+  },
+  {
+   "sefer": "y62",
+   "vendor": "crownst",
+   "price": 18.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #62. Order per child through the school."
+  },
+  {
+   "sefer": "y63",
+   "vendor": "crownst",
+   "price": 100.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #63. Order per child through the school."
+  },
+  {
+   "sefer": "y64",
+   "vendor": "crownst",
+   "price": 19.5,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #64. Order per child through the school."
+  },
+  {
+   "sefer": "y65",
+   "vendor": "crownst",
+   "price": 19.5,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #65. Order per child through the school."
+  },
+  {
+   "sefer": "y66",
+   "vendor": "crownst",
+   "price": 39.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #66. Order per child through the school."
+  },
+  {
+   "sefer": "y67",
+   "vendor": "crownst",
+   "price": 3.75,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #67. Order per child through the school."
+  },
+  {
+   "sefer": "y68",
+   "vendor": "crownst",
+   "price": 18.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #68. Order per child through the school."
+  },
+  {
+   "sefer": "y69",
+   "vendor": "crownst",
+   "price": 16.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #69. Order per child through the school."
+  },
+  {
+   "sefer": "y70",
+   "vendor": "crownst",
+   "price": 8.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #70. Order per child through the school."
+  },
+  {
+   "sefer": "y71",
+   "vendor": "crownst",
+   "price": 11.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #71. Order per child through the school."
+  },
+  {
+   "sefer": "y72",
+   "vendor": "crownst",
+   "price": 17.5,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #72. Order per child through the school."
+  },
+  {
+   "sefer": "y73",
+   "vendor": "crownst",
+   "price": 4.5,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #73. Order per child through the school."
+  },
+  {
+   "sefer": "y74",
+   "vendor": "crownst",
+   "price": 4.5,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #74. Order per child through the school."
+  },
+  {
+   "sefer": "y75",
+   "vendor": "crownst",
+   "price": 5.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #75. Order per child through the school."
+  },
+  {
+   "sefer": "y76",
+   "vendor": "crownst",
+   "price": 4.5,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #76. Order per child through the school."
+  },
+  {
+   "sefer": "y77",
+   "vendor": "crownst",
+   "price": 6.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #77. Order per child through the school."
+  },
+  {
+   "sefer": "y78",
+   "vendor": "crownst",
+   "price": 6.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #78. Order per child through the school."
+  },
+  {
+   "sefer": "y79",
+   "vendor": "crownst",
+   "price": 15.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #79. Order per child through the school."
+  },
+  {
+   "sefer": "y80",
+   "vendor": "crownst",
+   "price": 51.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #80. Order per child through the school."
+  },
+  {
+   "sefer": "y81",
+   "vendor": "crownst",
+   "price": 92.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #81. Order per child through the school."
+  },
+  {
+   "sefer": "y82",
+   "vendor": "crownst",
+   "price": 54.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #82. Order per child through the school."
+  },
+  {
+   "sefer": "y83",
+   "vendor": "crownst",
+   "price": 20.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #83. Order per child through the school."
+  },
+  {
+   "sefer": "y84",
+   "vendor": "crownst",
+   "price": 8.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #84. Order per child through the school."
+  },
+  {
+   "sefer": "y85",
+   "vendor": "crownst",
+   "price": 14.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #85. Order per child through the school."
+  },
+  {
+   "sefer": "y86",
+   "vendor": "crownst",
+   "price": 5.5,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #86. Order per child through the school."
+  },
+  {
+   "sefer": "y87",
+   "vendor": "crownst",
+   "price": 21.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #87. Order per child through the school."
+  },
+  {
+   "sefer": "y88",
+   "vendor": "crownst",
+   "price": 13.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #88. Order per child through the school."
+  },
+  {
+   "sefer": "y89",
+   "vendor": "crownst",
+   "price": 16.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #89. Order per child through the school."
+  },
+  {
+   "sefer": "y90",
+   "vendor": "crownst",
+   "price": 18.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #90. Order per child through the school."
+  },
+  {
+   "sefer": "y91",
+   "vendor": "crownst",
+   "price": 9.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #91. Order per child through the school."
+  },
+  {
+   "sefer": "y92",
+   "vendor": "crownst",
+   "price": 10.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #92. Order per child through the school."
+  },
+  {
+   "sefer": "y93",
+   "vendor": "crownst",
+   "price": 9.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #93. Order per child through the school."
+  },
+  {
+   "sefer": "y94",
+   "vendor": "crownst",
+   "price": 10.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #94. Order per child through the school."
+  },
+  {
+   "sefer": "y95",
+   "vendor": "crownst",
+   "price": 9.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #95. Order per child through the school."
+  },
+  {
+   "sefer": "y96",
+   "vendor": "crownst",
+   "price": 4.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #96. Order per child through the school."
+  },
+  {
+   "sefer": "y97",
+   "vendor": "crownst",
+   "price": 19.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #97. Order per child through the school."
+  },
+  {
+   "sefer": "y98",
+   "vendor": "crownst",
+   "price": 16.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #98. Order per child through the school."
+  },
+  {
+   "sefer": "y99",
+   "vendor": "crownst",
+   "price": 16.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #99. Order per child through the school."
+  },
+  {
+   "sefer": "y100",
+   "vendor": "crownst",
+   "price": 16.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #100. Order per child through the school."
+  },
+  {
+   "sefer": "y101",
+   "vendor": "crownst",
+   "price": 19.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #101. Order per child through the school."
+  },
+  {
+   "sefer": "y102",
+   "vendor": "crownst",
+   "price": 28.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #102. Order per child through the school."
+  },
+  {
+   "sefer": "y103",
+   "vendor": "crownst",
+   "price": 17.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #103. Order per child through the school."
+  },
+  {
+   "sefer": "y104",
+   "vendor": "crownst",
+   "price": 33.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #104. Order per child through the school."
+  },
+  {
+   "sefer": "y105",
+   "vendor": "crownst",
+   "price": 33.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #105. Order per child through the school."
+  },
+  {
+   "sefer": "y106",
+   "vendor": "crownst",
+   "price": 29.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #106. Order per child through the school."
+  },
+  {
+   "sefer": "y107",
+   "vendor": "crownst",
+   "price": 25.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #107. Order per child through the school."
+  },
+  {
+   "sefer": "y108",
+   "vendor": "crownst",
+   "price": 15.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #108. Order per child through the school."
+  },
+  {
+   "sefer": "y109",
+   "vendor": "crownst",
+   "price": 6.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #109. Order per child through the school."
+  },
+  {
+   "sefer": "y110",
+   "vendor": "crownst",
+   "price": 30.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #110. Order per child through the school."
+  },
+  {
+   "sefer": "y112",
+   "vendor": "crownst",
+   "price": 20.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #112. Order per child through the school."
+  },
+  {
+   "sefer": "y114",
+   "vendor": "crownst",
+   "price": 10.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #114. Order per child through the school."
+  },
+  {
+   "sefer": "sk",
+   "vendor": "sk890",
+   "price": 890,
+   "regular": 1250,
+   "url": "https://collive.com/this-hei-teves-sichos-kodesh-for-just-890/",
+   "asOf": "2026-12-01",
+   "note": "Only 200 sets. Pickup in Crown Heights included. US shipping +$150. Order at SK890.ORG."
+  }
+ ],
+ "vendors": [
+  {
+   "id": "crownst",
+   "name": "United Lubavitcher Yeshiva, Crown Street",
+   "type": "School",
+   "area": "Crown Heights, NY",
+   "url": "https://yttl.org/sefer/",
+   "status": "live",
+   "when": "Catalog is posted. Order per talmid. The preorder discount ended Dec 3, 2026, 3:00 PM.",
+   "src": "https://yttl.org/sefer/"
+  },
+  {
+   "id": "sk890",
+   "name": "SK890.ORG (Sichos Kodesh set)",
+   "type": "Vendor",
+   "area": "Crown Heights pickup, ships in US",
+   "url": "https://collive.com/this-hei-teves-sichos-kodesh-for-just-890/",
+   "status": "live",
+   "when": "Hei Teves price, 200 sets only.",
+   "src": "https://collive.com/this-hei-teves-sichos-kodesh-for-just-890/"
+  },
+  {
+   "id": "nyack",
+   "name": "Yeshivas Tomchei Temimim Nyack",
+   "type": "School",
+   "area": "45 South Blvd, Nyack, NY",
+   "url": "https://chabadyeshiva.org/news/nyack-yeshiva-hey-teves-seforim-sale-2026/",
+   "status": "dated",
+   "when": "In-person sale Tuesday, Dec 15, 2026 (5 Tevet) from 8:00 PM. Prices not published yet.",
+   "src": "https://chabadyeshiva.org/news/nyack-yeshiva-hey-teves-seforim-sale-2026/"
+  },
+  {
+   "id": "kehot",
+   "name": "Kehot Publication Society",
+   "type": "Publisher",
+   "area": "Crown Heights and online",
+   "url": "https://store.kehotonline.com/",
+   "status": "watch",
+   "when": "2026 sale not announced yet as far as we found. Last year it ran about a week around Hei Teves.",
+   "src": "https://samsaves.com/hey-teves-book-sales-deals-mega-list/"
+  },
+  {
+   "id": "sie",
+   "name": "Sichos In English",
+   "type": "Publisher",
+   "area": "Online",
+   "url": "https://www.sie.org/",
+   "status": "watch",
+   "when": "2026 sale not announced yet as far as we found. Last year it ran site-wide for about a week.",
+   "src": "https://samsaves.com/hey-teves-book-sales-deals-mega-list/"
+  },
+  {
+   "id": "sdeals",
+   "name": "Seforim Deals",
+   "type": "Store",
+   "area": "Crown Heights and online",
+   "url": "https://seforimdeals.com/",
+   "status": "watch",
+   "when": "2026 sale not announced yet as far as we found. Check their site.",
+   "src": "https://samsaves.com/hey-teves-book-sales-deals-mega-list/"
+  },
+  {
+   "id": "splace",
+   "name": "Seforim Place",
+   "type": "Store",
+   "area": "Crown Heights and online",
+   "url": "https://seforimplace.com/",
+   "status": "watch",
+   "when": "2026 sale not announced yet as far as we found. Check their site.",
+   "src": "https://samsaves.com/hey-teves-book-sales-deals-mega-list/"
+  },
+  {
+   "id": "judaica",
+   "name": "Judaica.com",
+   "type": "Store",
+   "area": "Online",
+   "url": "https://www.judaica.com/",
+   "status": "watch",
+   "when": "2026 sale not announced yet as far as we found. Check their site.",
+   "src": "https://samsaves.com/hey-teves-book-sales-deals-mega-list/"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hei Teves Finder · Compare sefarim sale prices</title>
+<meta name="description" content="Search a sefer and see its Hei Teves sale price at every store, school and vendor, cheapest first.">
+<meta property="og:title" content="Hei Teves Finder"><meta property="og:description" content="One search. Every Hei Teves sefarim sale price, cheapest first.">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header class="top">
+  <div class="brand"><span class="logo">ה׳</span><div><b>Hei Teves Finder</b><small>Sefarim sale prices</small></div></div>
+  <div class="tools">
+    <button id="mode" title="Day / Auto / Night">Auto</button>
+    <button id="share" title="Share">Share</button>
+  </div>
+</header>
+<section class="hero">
+  <div class="count" id="count"></div>
+  <h1>Which store has it cheapest?</h1>
+  <p class="sub">Search a sefer. See every Hei Teves price we have, lowest first.</p>
+  <div class="search"><input id="q" type="search" placeholder="Search a sefer, e.g. Tanya or תניא" autocomplete="off" aria-label="Search sefarim"><button id="clear" hidden>×</button></div>
+  <div class="chips" id="chips"></div>
+  <div class="meta" id="meta"></div>
+</section>
+<main>
+  <div id="results"></div>
+  <section class="panel" id="stores">
+    <h2>Stores, schools and vendors</h2>
+    <p class="muted">Where each sale stands today. We only show a price when we have seen it at its source.</p>
+    <div id="vendors"></div>
+  </section>
+  <section class="panel" id="submit">
+    <h2>Add a sale price</h2>
+    <p class="muted">Run a store or school sale, or spotted a price? Send it with a link or a photo of the flyer. We check it before it goes live.</p>
+    <form id="form">
+      <div class="row"><label>Store, school or vendor<input name="vendor" required></label><label>Sefer name<input name="sefer" required></label></div>
+      <div class="row"><label>Hei Teves price ($)<input name="price" type="number" step="0.01" min="0" required></label><label>Regular price ($, optional)<input name="regular" type="number" step="0.01" min="0"></label></div>
+      <label>Link to the sale or flyer<input name="url" type="url" placeholder="https://"></label>
+      <label>Sale dates, pickup or shipping notes<input name="note"></label>
+      <label>Your name or contact (optional, not shown)<input name="contact"></label>
+      <button class="primary" type="submit">Send for review</button>
+      <p class="muted" id="formmsg" role="status"></p>
+    </form>
+  </section>
+  <section class="panel" id="how">
+    <h2>How prices get here</h2>
+    <ol>
+      <li><b>From the source.</b> Each price is copied from the store's own page, catalog or flyer, with the link and the date we saw it.</li>
+      <li><b>From vendors and schools.</b> They send their list. We check it before it shows.</li>
+      <li><b>From you.</b> Send a flyer or screenshot. Nothing shows until it is checked.</li>
+    </ol>
+    <p class="muted">Prices change. Always confirm at checkout. Shipping, tax and pickup terms differ by store. This site is not run by any store.</p>
+  </section>
+</main>
+<footer>Hei Teves Finder · 5 Tevet 5787 · Dec 15, 2026 · Prices listed with their source and date</footer>
+<script src="app.js"></script>
+<script src="integrations.js"></script>
+</body></html>
