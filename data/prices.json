@@ -1186,6 +1186,18 @@
    "cat": "English & biographies",
    "img": "img/o36.jpg",
    "imgFrom": "the sale flyer"
+  },
+  {
+   "id": "y111",
+   "he": "",
+   "en": "770 Lucite Tzedakah Box",
+   "cat": "Gifts & pushkas"
+  },
+  {
+   "id": "y113",
+   "he": "",
+   "en": "Leather Tzedakah Bag",
+   "cat": "Gifts & pushkas"
   }
  ],
  "offers": [
@@ -1196,7 +1208,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #1. Order per child through the school."
+   "note": "Catalog #1. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y2",
@@ -1205,7 +1218,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #2. Order per child through the school."
+   "note": "Catalog #2. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y3",
@@ -1214,7 +1228,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #3. Order per child through the school."
+   "note": "Catalog #3. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y4",
@@ -1223,7 +1238,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #4. Order per child through the school."
+   "note": "Catalog #4. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y5",
@@ -1232,7 +1248,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #5. Order per child through the school."
+   "note": "Catalog #5. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y6",
@@ -1241,7 +1258,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #6. Order per child through the school."
+   "note": "Catalog #6. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y7",
@@ -1250,7 +1268,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #7. Order per child through the school."
+   "note": "Catalog #7. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y8",
@@ -1259,7 +1278,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #8. Order per child through the school."
+   "note": "Catalog #8. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y9",
@@ -1268,7 +1288,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #9. Order per child through the school."
+   "note": "Catalog #9. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y10",
@@ -1277,7 +1298,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #10. Order per child through the school."
+   "note": "Catalog #10. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y11",
@@ -1286,7 +1308,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #11. Order per child through the school."
+   "note": "Catalog #11. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y12",
@@ -1295,7 +1318,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #12. Order per child through the school."
+   "note": "Catalog #12. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y13",
@@ -1304,7 +1328,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #13. Order per child through the school."
+   "note": "Catalog #13. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y14",
@@ -1313,7 +1338,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #14. Order per child through the school."
+   "note": "Catalog #14. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y15",
@@ -1322,7 +1348,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #15. Order per child through the school."
+   "note": "Catalog #15. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y16",
@@ -1331,7 +1358,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #16. Order per child through the school."
+   "note": "Catalog #16. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y17",
@@ -1340,7 +1368,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #17. Order per child through the school."
+   "note": "Catalog #17. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y18",
@@ -1349,7 +1378,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #18. Order per child through the school."
+   "note": "Catalog #18. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y19",
@@ -1358,7 +1388,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #19. Order per child through the school."
+   "note": "Catalog #19. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y20",
@@ -1367,7 +1398,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #20. Order per child through the school."
+   "note": "Catalog #20. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y21",
@@ -1376,7 +1408,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #21. Order per child through the school."
+   "note": "Catalog #21. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y22",
@@ -1385,7 +1418,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #22. Order per child through the school."
+   "note": "Catalog #22. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y23",
@@ -1394,7 +1428,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #23. Order per child through the school."
+   "note": "Catalog #23. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y24",
@@ -1403,7 +1438,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #24. Order per child through the school."
+   "note": "Catalog #24. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y25",
@@ -1412,7 +1448,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #25. Order per child through the school."
+   "note": "Catalog #25. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y26",
@@ -1421,7 +1458,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #26. Order per child through the school."
+   "note": "Catalog #26. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y27",
@@ -1430,7 +1468,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #27. Order per child through the school."
+   "note": "Catalog #27. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y28",
@@ -1439,7 +1478,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #28. Order per child through the school."
+   "note": "Catalog #28. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y29",
@@ -1448,7 +1488,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #29. Order per child through the school."
+   "note": "Catalog #29. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y30",
@@ -1457,7 +1498,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #30. Order per child through the school."
+   "note": "Catalog #30. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y31",
@@ -1466,7 +1508,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #31. Order per child through the school."
+   "note": "Catalog #31. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y32",
@@ -1475,7 +1518,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #32. Order per child through the school."
+   "note": "Catalog #32. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y33",
@@ -1484,7 +1528,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #33. Order per child through the school."
+   "note": "Catalog #33. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y34",
@@ -1493,7 +1538,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #34. Order per child through the school."
+   "note": "Catalog #34. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y35",
@@ -1502,7 +1548,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #35. Order per child through the school."
+   "note": "Catalog #35. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y36",
@@ -1511,7 +1558,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #36. Order per child through the school."
+   "note": "Catalog #36. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y37",
@@ -1520,7 +1568,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #37. Order per child through the school."
+   "note": "Catalog #37. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y38",
@@ -1529,7 +1578,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #38. Order per child through the school."
+   "note": "Catalog #38. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y39",
@@ -1538,7 +1588,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #39. Order per child through the school."
+   "note": "Catalog #39. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y40",
@@ -1547,7 +1598,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #40. Order per child through the school."
+   "note": "Catalog #40. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y41",
@@ -1556,7 +1608,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #41. Order per child through the school."
+   "note": "Catalog #41. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y42",
@@ -1565,7 +1618,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #42. Order per child through the school."
+   "note": "Catalog #42. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y43",
@@ -1574,7 +1628,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #43. Order per child through the school."
+   "note": "Catalog #43. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y44",
@@ -1583,7 +1638,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #44. Order per child through the school."
+   "note": "Catalog #44. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y45",
@@ -1592,7 +1648,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #45. Order per child through the school."
+   "note": "Catalog #45. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y46",
@@ -1601,7 +1658,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #46. Order per child through the school."
+   "note": "Catalog #46. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y47",
@@ -1610,7 +1668,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #47. Order per child through the school."
+   "note": "Catalog #47. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y48",
@@ -1619,7 +1678,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #48. Order per child through the school."
+   "note": "Catalog #48. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y49",
@@ -1628,7 +1688,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #49. Order per child through the school."
+   "note": "Catalog #49. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y50",
@@ -1637,7 +1698,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #50. Order per child through the school."
+   "note": "Catalog #50. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y51",
@@ -1646,7 +1708,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #51. Order per child through the school."
+   "note": "Catalog #51. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y52",
@@ -1655,7 +1718,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #52. Order per child through the school."
+   "note": "Catalog #52. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y53",
@@ -1664,7 +1728,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #53. Order per child through the school."
+   "note": "Catalog #53. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y54",
@@ -1673,7 +1738,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #54. Order per child through the school."
+   "note": "Catalog #54. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y55",
@@ -1682,7 +1748,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #55. Order per child through the school."
+   "note": "Catalog #55. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y56",
@@ -1691,7 +1758,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #56. Order per child through the school."
+   "note": "Catalog #56. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y57",
@@ -1700,7 +1768,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #57. Order per child through the school."
+   "note": "Catalog #57. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y58",
@@ -1709,7 +1778,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #58. Order per child through the school."
+   "note": "Catalog #58. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y59",
@@ -1718,7 +1788,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #59. Order per child through the school."
+   "note": "Catalog #59. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y60",
@@ -1727,7 +1798,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #60. Order per child through the school."
+   "note": "Catalog #60. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y61",
@@ -1736,7 +1808,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #61. Order per child through the school."
+   "note": "Catalog #61. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y62",
@@ -1745,7 +1818,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #62. Order per child through the school."
+   "note": "Catalog #62. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y63",
@@ -1754,7 +1828,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #63. Order per child through the school."
+   "note": "Catalog #63. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y64",
@@ -1763,7 +1838,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #64. Order per child through the school."
+   "note": "Catalog #64. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y65",
@@ -1772,7 +1848,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #65. Order per child through the school."
+   "note": "Catalog #65. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y66",
@@ -1781,7 +1858,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #66. Order per child through the school."
+   "note": "Catalog #66. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y67",
@@ -1790,7 +1868,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #67. Order per child through the school."
+   "note": "Catalog #67. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y68",
@@ -1799,7 +1878,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #68. Order per child through the school."
+   "note": "Catalog #68. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y69",
@@ -1808,7 +1888,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #69. Order per child through the school."
+   "note": "Catalog #69. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y70",
@@ -1817,7 +1898,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #70. Order per child through the school."
+   "note": "Catalog #70. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y71",
@@ -1826,7 +1908,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #71. Order per child through the school."
+   "note": "Catalog #71. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y72",
@@ -1835,7 +1918,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #72. Order per child through the school."
+   "note": "Catalog #72. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y73",
@@ -1844,7 +1928,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #73. Order per child through the school."
+   "note": "Catalog #73. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y74",
@@ -1853,7 +1938,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #74. Order per child through the school."
+   "note": "Catalog #74. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y75",
@@ -1862,7 +1948,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #75. Order per child through the school."
+   "note": "Catalog #75. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y76",
@@ -1871,7 +1958,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #76. Order per child through the school."
+   "note": "Catalog #76. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y77",
@@ -1880,7 +1968,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #77. Order per child through the school."
+   "note": "Catalog #77. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y78",
@@ -1889,7 +1978,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #78. Order per child through the school."
+   "note": "Catalog #78. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y79",
@@ -1898,7 +1988,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #79. Order per child through the school."
+   "note": "Catalog #79. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y80",
@@ -1907,7 +1998,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #80. Order per child through the school."
+   "note": "Catalog #80. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y81",
@@ -1916,7 +2008,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #81. Order per child through the school."
+   "note": "Catalog #81. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y82",
@@ -1925,7 +2018,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #82. Order per child through the school."
+   "note": "Catalog #82. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y83",
@@ -1934,7 +2028,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #83. Order per child through the school."
+   "note": "Catalog #83. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y84",
@@ -1943,7 +2038,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #84. Order per child through the school."
+   "note": "Catalog #84. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y85",
@@ -1952,7 +2048,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #85. Order per child through the school."
+   "note": "Catalog #85. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y86",
@@ -1961,7 +2058,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #86. Order per child through the school."
+   "note": "Catalog #86. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y87",
@@ -1970,7 +2068,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #87. Order per child through the school."
+   "note": "Catalog #87. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y88",
@@ -1979,7 +2078,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #88. Order per child through the school."
+   "note": "Catalog #88. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y89",
@@ -1988,7 +2088,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #89. Order per child through the school."
+   "note": "Catalog #89. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y90",
@@ -1997,7 +2098,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #90. Order per child through the school."
+   "note": "Catalog #90. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y91",
@@ -2006,7 +2108,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #91. Order per child through the school."
+   "note": "Catalog #91. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y92",
@@ -2015,7 +2118,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #92. Order per child through the school."
+   "note": "Catalog #92. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y93",
@@ -2024,7 +2128,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #93. Order per child through the school."
+   "note": "Catalog #93. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y94",
@@ -2033,7 +2138,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #94. Order per child through the school."
+   "note": "Catalog #94. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y95",
@@ -2042,7 +2148,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #95. Order per child through the school."
+   "note": "Catalog #95. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y96",
@@ -2051,7 +2158,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #96. Order per child through the school."
+   "note": "Catalog #96. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y97",
@@ -2060,7 +2168,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #97. Order per child through the school."
+   "note": "Catalog #97. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y98",
@@ -2069,7 +2178,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #98. Order per child through the school."
+   "note": "Catalog #98. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y99",
@@ -2078,7 +2188,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #99. Order per child through the school."
+   "note": "Catalog #99. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y100",
@@ -2087,7 +2198,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #100. Order per child through the school."
+   "note": "Catalog #100. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y101",
@@ -2096,7 +2208,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #101. Order per child through the school."
+   "note": "Catalog #101. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y102",
@@ -2105,7 +2218,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #102. Order per child through the school."
+   "note": "Catalog #102. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y103",
@@ -2114,7 +2228,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #103. Order per child through the school."
+   "note": "Catalog #103. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y104",
@@ -2123,7 +2238,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #104. Order per child through the school."
+   "note": "Catalog #104. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y105",
@@ -2132,7 +2248,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #105. Order per child through the school."
+   "note": "Catalog #105. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y106",
@@ -2141,7 +2258,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #106. Order per child through the school."
+   "note": "Catalog #106. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y107",
@@ -2150,7 +2268,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #107. Order per child through the school."
+   "note": "Catalog #107. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y108",
@@ -2159,7 +2278,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #108. Order per child through the school."
+   "note": "Catalog #108. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y109",
@@ -2168,7 +2288,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #109. Order per child through the school."
+   "note": "Catalog #109. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y110",
@@ -2177,7 +2298,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #110. Order per child through the school."
+   "note": "Catalog #110. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y112",
@@ -2186,7 +2308,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #112. Order per child through the school."
+   "note": "Catalog #112. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "y114",
@@ -2195,7 +2318,8 @@
    "regular": null,
    "url": "https://yttl.org/sefer/",
    "asOf": "2026-12-05",
-   "note": "Catalog #114. Order per child through the school."
+   "note": "Catalog #114. Sale closed, reference price.",
+   "srcLabel": "school page + catalog PDF"
   },
   {
    "sefer": "sk",
@@ -2965,6 +3089,26 @@
    "restricted": true,
    "elig": "Students of Crown Heights schools only (per the user). Confirm with the school.",
    "srcLabel": "Flyer from user"
+  },
+  {
+   "sefer": "y111",
+   "vendor": "crownst",
+   "price": 20.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #111. In the printed catalog but not in the school page's item list on Dec 5. Sale closed, reference price.",
+   "srcLabel": "catalog PDF"
+  },
+  {
+   "sefer": "y113",
+   "vendor": "crownst",
+   "price": 18.0,
+   "regular": null,
+   "url": "https://yttl.org/sefer/",
+   "asOf": "2026-12-05",
+   "note": "Catalog #113. In the printed catalog but not in the school page's item list on Dec 5. Sale closed, reference price.",
+   "srcLabel": "catalog PDF"
   }
  ],
  "vendors": [
@@ -2974,9 +3118,10 @@
    "type": "School",
    "area": "Crown Heights, NY",
    "url": "https://yttl.org/sefer/",
-   "status": "live",
-   "when": "Catalog is posted. Order per talmid. The preorder discount ended Dec 3, 2026, 3:00 PM.",
-   "src": "https://yttl.org/sefer/"
+   "status": "closed",
+   "when": "Sale closed. The school's page said \"The sale is closed\" when checked Dec 5, 2026 (about 8 PM). Orders were due Thursday 23 Kislev (Dec 3), 3:00 PM, per its printed catalog and page. Seforim go to the talmidim in yeshiva. Questions: school office 718-774-4131 (from the school's page). Prices below are reference only.",
+   "src": "https://yttl.org/sefer/ and printed catalog PDF from the user",
+   "closed": true
   },
   {
    "id": "ohrmen",

@@ -9,28 +9,31 @@ let cart=JSON.parse(localStorage.hf_cart||'[]'); // [{id,qty,vendor}]
 if(P.get('cart'))cart=P.get('cart').split(',').map(id=>({id,qty:id==='y88'?2:1,vendor:null}));
 const save=()=>localStorage.hf_cart=JSON.stringify(cart);
 let stud=localStorage.hf_stud!=='0';
-const offersOf=id=>D.offers.filter(o=>o.sefer===id&&(stud||!o.restricted)).sort((a,b)=>a.price-b.price);
+const isClosed=o=>(D.vendors.find(v=>v.id===o.vendor)||{}).closed;
+const offersOf=id=>D.offers.filter(o=>o.sefer===id&&(stud||!o.restricted)&&!isClosed(o)).sort((a,b)=>a.price-b.price);
+const showOf=id=>D.offers.filter(o=>o.sefer===id&&(stud||!o.restricted)).sort((a,b)=>(isClosed(a)-isClosed(b))||a.price-b.price);
 const unit=o=>o.unit==='vol'?' / vol':o.unit==='set'?' / set':'';
 const vname=(v,o)=>v.url?`<a href="${v.url}" target="_blank" rel="noopener">${esc(v.name)}</a>`:esc(v.name);
+const closedTag=o=>isClosed(o)?'<span class="clo">SALE CLOSED</span>':'';
 const studTag=o=>o.restricted?`<span class="stu" title="${esc(o.elig||'')}">STUDENTS ONLY</span>`:'';
 const inCart=id=>cart.find(c=>c.id===id);
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function pic(s){return s.img?`<div class="pic"><img src="${s.img}" alt="${esc(s.en)}" loading="lazy" onerror="this.parentNode.textContent='No photo'"></div>`:`<div class="pic">No photo yet</div>`}
-function bdg(o,i){if(o.length<2)return '';const x=o[i];const open=o.find(y=>!y.restricted);if(i===0&&x.restricted&&open&&open.price>x.price)return ' <span class="badge">LOWEST</span>';if(!x.restricted&&x===open)return ' <span class="badge">'+(o[0].restricted&&o[0].price<x.price?'LOWEST FOR ALL':'LOWEST')+'</span>';if(i===0)return ' <span class="badge">LOWEST</span>';return ''}
-function cmp(s,o){const vm=vmap();const have=new Set(o.map(x=>x.vendor));
- const rows=o.map((x,i)=>`<div class="crow ${i===0?'best':''}"><span>${esc(vm[x.vendor].name)}${bdg(o,i)}${studTag(x)}</span><span class="pp">${x.regular?`<s class="note">${money(x.regular)}</s> `:''}${money(x.price)}${unit(x)}</span></div>`).join('');
+function bdg(o,i){const x=o[i];if(isClosed(x))return '';o=o.filter(y=>!isClosed(y));i=o.indexOf(x);if(o.length<2)return '';const open=o.find(y=>!y.restricted);if(i===0&&x.restricted&&open&&open.price>x.price)return ' <span class="badge">LOWEST</span>';if(!x.restricted&&x===open)return ' <span class="badge">'+(o[0].restricted&&o[0].price<x.price?'LOWEST FOR ALL':'LOWEST')+'</span>';if(i===0)return ' <span class="badge">LOWEST</span>';return ''}
+function cmp(s,o){o=showOf(s.id);const vm=vmap();const have=new Set(o.map(x=>x.vendor));
+ const rows=o.map((x,i)=>`<div class="crow ${i===0?'best':''}"><span>${esc(vm[x.vendor].name)}${bdg(o,i)}${closedTag(x)}${studTag(x)}</span><span class="pp">${x.regular?`<s class="note">${money(x.regular)}</s> `:''}${money(x.price)}${unit(x)}</span></div>`).join('');
  const none=D.vendors.filter(v=>!have.has(v.id)).map(v=>`<div class="crow"><span class="np">${esc(v.name)}</span><span class="np">${v.status==='live'?'not listed':'no price posted yet'}</span></div>`).join('');
  return `<div class="cmp"><h4>Compare all stores</h4>${rows}${none}</div>`}
-function card(s){const o=offersOf(s.id);const vm=vmap();
+function card(s){const o=showOf(s.id);const vm=vmap();
  return `<article class="item" id="i-${s.id}"><div class="hd">${pic(s)}<div><h3>${esc(s.en)}</h3>${s.he?`<div class="he" dir="rtl">${esc(s.he)}</div>`:''}<div class="note">${esc(s.cat)}${s.img?` · photo: ${esc(s.imgFrom)}`:''}</div></div></div>`+
- o.map((x,i)=>{const pct=x.regular?Math.round((1-x.price/x.regular)*100):0;return `<div class="offer"><div><div class="vn">${x.url?`<a href="${x.url}" target="_blank" rel="noopener">${esc(vm[x.vendor].name)}</a>`:esc(vm[x.vendor].name)}${bdg(o,i)}${studTag(x)}</div><div class="note">${esc(x.note||'')} · ${x.srcLabel?esc(x.srcLabel)+', ':'seen '}${x.asOf}</div></div><div class="price">${x.regular?`<s>${money(x.regular)}</s>`:''}<b>${money(x.price)}</b><span class="note">${unit(x)}</span>${pct?`<span class="off">${pct}% off</span>`:''}</div></div>`}).join('')+
- `<div class="acts"><button class="btn ${inCart(s.id)?'on':''}" data-w="${s.id}">${inCart(s.id)?'✓ On my list':'+ Add to my list'}</button></div>`+cmp(s,o)+`</article>`}
+ o.map((x,i)=>{const pct=x.regular?Math.round((1-x.price/x.regular)*100):0;return `<div class="offer"><div><div class="vn">${x.url?`<a href="${x.url}" target="_blank" rel="noopener">${esc(vm[x.vendor].name)}</a>`:esc(vm[x.vendor].name)}${bdg(o,i)}${closedTag(x)}${studTag(x)}</div><div class="note">${esc(x.note||'')} · ${x.srcLabel?esc(x.srcLabel)+', ':'seen '}${x.asOf}</div></div><div class="price">${x.regular?`<s>${money(x.regular)}</s>`:''}<b>${money(x.price)}</b><span class="note">${unit(x)}</span>${pct?`<span class="off">${pct}% off</span>`:''}</div></div>`}).join('')+
+ (offersOf(s.id).length?`<div class="acts"><button class="btn ${inCart(s.id)?'on':''}" data-w="${s.id}">${inCart(s.id)?'✓ On my list':'+ Add to my list'}</button></div>`:`<div class="note" style="margin-top:10px">Sale closed. Price shown for reference, it cannot be added to a list.</div>`)+cmp(s,o)+`</article>`}
 function render(){
   const toks=norm(q).split(' ').filter(Boolean);
-  let rows=D.sefarim.filter(s=>(cat==='All'||s.cat===cat)&&offersOf(s.id).length);
+  let rows=D.sefarim.filter(s=>(cat==='All'||s.cat===cat)&&showOf(s.id).length);
   if(toks.length){const ex=toks.map(t=>t+' '+(ALIAS[t]||''));rows=rows.filter(s=>{const h=norm(s.he+' '+s.en+' '+(s.alt||''));return toks.every((t,i)=>ex[i].split(' ').filter(Boolean).some(x=>h.includes(x)))})}
   if(!toks.length&&cat==='All')rows.sort((a,b)=>a.en.localeCompare(b.en));
-  $('#studl').checked=stud;$('#meta').textContent=`${rows.length} sefarim · ${D.offers.filter(o=>stud||!o.restricted).length} prices · ${D.vendors.filter(v=>v.status==='live').length} sales live · updated ${D.updated}`;
+  $('#studl').checked=stud;$('#meta').textContent=`${rows.length} sefer${rows.length===1?'':'im'} · ${D.offers.filter(o=>stud||!o.restricted).length} prices · ${D.vendors.filter(v=>v.status==='live').length} open sale${D.vendors.filter(v=>v.status==='live').length===1?'':'s'} · updated ${D.updated}`;
   $('#results').innerHTML=rows.length?rows.slice(0,40).map(card).join('')+(rows.length>40?'<p class="empty">Showing 40. Type to narrow it down.</p>':''):`<p class="empty">No price yet for “${esc(q)}”.<br>Stores are still posting. Add one below if you saw it.</p>`;
   $('#studl').onchange=e=>{stud=e.target.checked;localStorage.hf_stud=stud?'1':'0';cart=cart.filter(c=>offersOf(c.id).length);render();if($('#sheet').classList.contains('open'))sheet()};
   document.querySelectorAll('[data-w]').forEach(b=>b.onclick=()=>{toggle(b.dataset.w)});
@@ -50,7 +53,7 @@ function sheet(){const t=totals();const vm=vmap();const sf=Object.fromEntries(D.
  const em=$('#empty');if(em)em.onclick=()=>{cart=[];save();render();sheet()};
  $('#closeS').onclick=()=>$('#sheet').classList.remove('open');
  $('#sheet').classList.add('open')}
-function vendors(){const L={live:'Sale live',dated:'Date set',watch:'Not announced'};$('#vendors').innerHTML=D.vendors.map(v=>`<div class="v"><b>${vname(v)}</b><span class="st ${v.status}">${L[v.status]}</span>${v.restricted?'<span class="stu">STUDENTS ONLY</span>':''}<div class="note">${v.type} · ${v.area}</div><div class="muted">${v.when}</div></div>`).join('')}
+function vendors(){const L={live:'Sale live',dated:'Date set',watch:'Not announced',closed:'Sale closed'};$('#vendors').innerHTML=D.vendors.map(v=>`<div class="v"><b>${vname(v)}</b><span class="st ${v.status}">${L[v.status]}</span>${v.restricted?'<span class="stu">STUDENTS ONLY</span>':''}<div class="note">${v.type} · ${v.area}</div><div class="muted">${v.when}</div></div>`).join('')}
 function chips(){const cs=['All',...new Set(D.sefarim.map(s=>s.cat))];$('#chips').innerHTML=cs.map(c=>`<button class="chip ${c===cat?'on':''}" data-c="${c}">${c}</button>`).join('');document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{cat=b.dataset.c;chips();render()})}
 $('#q').value=q;fetch('data/prices.json').then(r=>r.json()).then(d=>{D=d;$('#count').textContent=days();chips();vendors();render()});
 $('#fab').onclick=sheet;$('#sheet').onclick=e=>{if(e.target.id==='sheet')e.target.classList.remove('open')};
