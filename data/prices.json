@@ -4598,7 +4598,8 @@
    "url": "https://www.esicha.org/",
    "status": "listed",
    "when": "Sale prices (with the regular price crossed out) are shown on the Vaad’s own online store, esicha.org, as of Dec 5, 2026. We did not find a 2026 Hei Teves sale announcement on the site yet, so these may be last year’s sale prices still showing. Confirm at checkout. Pickup and delivery for 2026 are not confirmed.",
-   "src": "https://www.esicha.org/ product pages, read Dec 5, 2026"
+   "src": "https://www.esicha.org/ product pages, read Dec 5, 2026",
+   "stale": true
   },
   {
    "id": "nyack",
