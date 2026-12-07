@@ -162,7 +162,7 @@ function openPanel(id){openMenu(false);document.querySelectorAll('.panel.show').
 function closePanel(){document.querySelectorAll('.panel.show').forEach(p=>p.classList.remove('show'));document.body.classList.remove('lock')}
 window.openPanel=openPanel;
 document.querySelectorAll('.panel').forEach(p=>{const b=document.createElement('button');b.className='pback';b.type='button';b.onclick=closePanel;p.prepend(b)});
-function pbl(){document.querySelectorAll('.pback').forEach(b=>b.textContent=(lang==='he'?'→ ':'← ')+T().back)}
+function pbl(){document.querySelectorAll('.pback').forEach(b=>b.innerHTML='<span class="parrow" aria-hidden="true">'+(lang==='he'?'→':'←')+'</span><span>'+T().back+'</span>')}
 const _al=applyLang;applyLang=function(){_al();pbl()};
 $('#menubtn').onclick=()=>openMenu(!$('#drawer').classList.contains('open'));$('#dclose').onclick=$('#scrim').onclick=()=>openMenu(false);
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-p]');if(!b)return;const p=b.dataset.p;if(p==='list'){openMenu(false);sheet()}else openPanel(p)});
