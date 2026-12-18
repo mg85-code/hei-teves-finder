@@ -1,10 +1,10 @@
 window.HF_FB={key:'AIzaSyBOGMesB7arLJa3SxAsqnMeVs1LjyZmBsI',db:'projects/my-apps-33331/databases/(default)/documents'};
 const $=s=>document.querySelector(s);const P=new URLSearchParams(location.search);let D,cat=new URLSearchParams(location.search).get('cat')||'All',q=P.get('q')||'';
-const I18={en:{h1:'Find the lowest price<br>for any sefer',ph:'Search a sefer, English or Hebrew',menu:'Menu',conf:'Confirm how to order',ly:'2026 not announced',buy:'Buy',more2:'More',lg:'Language',sendsub:'Flyer, link or price',back:'Back',list:'My list',share:'Share this site with a friend',stores:'Stores and sales',how:'How it works',
+const I18={en:{h1:'Find the lowest price<br>for any sefer',ph:'Search a sefer, English or Hebrew',menu:'Menu',conf:'Confirm how to order',ly:'2026 not announced',buy:'Buy',visit:'Visit store',more2:'More',lg:'Language',sendsub:'Flyer, link or price',back:'Back',list:'My list',share:'Share this site with a friend',stores:'Stores and sales',how:'How it works',
  f_intro:'We check everything before it shows.',k_sale:'Sale price',k_store:'Store website',k_flyer:'Flyer',k_link:'Link',k_shots:'Screenshots',ks_sale:'',ks_store:'',ks_flyer:'',ks_link:'',ks_shots:'',f_files:'Photos (up to 3)',addp:'Send a sale',s_need:'Fill in the missing fields.',s_sending:'Sending…',s_ok:'Thank you. We will check it before it goes live.',s_fail:'Could not send. Try again.',s_pdf:'Please send photos or screenshots, not a PDF. For a PDF, send its link.',s_big:'That image is too big. Try a smaller photo.',addlink:'Send it in',f_vendor:'Store',f_sefer:'Sefer name',f_price:'Sale price ($)',f_reg:'Regular price ($)',f_url:'Link',f_note:'Note',f_contact:'Contact (optional, private)',f_send:'Send for review',
  how1:"Prices are copied from each store's own page or flyer, with the date. Nothing shows until it is checked.",how2:'Prices change. Confirm at checkout. Not run by any store.',foot:'Hei Teves 5787 · Tuesday, December 15, 2026',
  all:'All categories',sets:'Sets and bundles',day:'Day',auto:'Auto',night:'Night',n:(n,d)=>`${n} sefarim`,
- add:'Add to my list',on:'On my list',closed:'Sale closed',closedref:'Sale closed. Reference only.',lowof:n=>'lowest of '+n,one:'1 store',pervol:'per volume',perset:'per set',low:'Lowest',lowall:'Lowest for all',notat:'Not listed at: ',photo:'Photo: ',off:p=>p+'% off',
+ add:'Add to my list',on:'On my list',closed:'Sale closed',soon:d=>'Starts '+d,closedref:'Sale closed. Reference only.',lowof:n=>'lowest of '+n,one:'1 store',pervol:'per volume',perset:'per set',low:'Lowest',lowall:'Lowest for all',notat:'Not listed at: ',photo:'Photo: ',off:p=>p+'% off',
  dropped:'Price dropped',was:(p,d)=>`was ${p} on ${d}`,pickup:'Pickup: ',empty:q=>`No price yet for “${q}”.<br><a href="#submit" data-open="1">Saw a sale? Send it in.</a>`,more:'Showing 40. Type to narrow it down.',
  lt:'My list',tot:'Before shipping and tax.',combined:'Combined total',cheap:'Best deal for my list',allbest:'All at the lowest price.',lowtip:(a,b)=>`Choosing the lowest price for every item would total ${a}, saving ${b}.`,
  copy:'Copy my list',clear:'Clear list',close:'Close',emptyl:'Your list is empty.',copied:'Copied',pic:'Share as picture',
@@ -13,11 +13,11 @@ const I18={en:{h1:'Find the lowest price<br>for any sefer',ph:'Search a sefer, E
  days:n=>n>1?`${n} days to Hei Teves · Tue, Dec 15`:n===1?'Hei Teves is tomorrow':n===0?'Hei Teves is today':'Hei Teves 5787 has passed',
  cats:{},pt:'Share my list',psave:'Share or save',pclose:'Back',ptitle:'My Hei Teves list',pfoot:'Before shipping and tax. Hei Teves Finder',pcomb:'Total',linkcp:'Link copied',submitprev:'Preview only: submissions open when the site goes live.',thanks:'Thank you. We will check it and add it.',fail:'Could not send. Try again.',
  mm:'Mode'},
-he:{h1:'מצאו את המחיר הזול ביותר<br>לכל ספר',ph:'חפשו ספר, באנגלית או בעברית',menu:'תפריט',conf:'יש לאשר דרך הזמנה',ly:'מבצע 2026 טרם הוכרז',buy:'לקנייה',more2:'עוד',lg:'שפה',sendsub:'מודעה, קישור או מחיר',back:'חזרה',list:'הרשימה שלי',share:'שיתוף האתר עם חבר',stores:'חנויות ומכירות',how:'איך זה עובד',
+he:{h1:'מצאו את המחיר הזול ביותר<br>לכל ספר',ph:'חפשו ספר, באנגלית או בעברית',menu:'תפריט',conf:'יש לאשר דרך הזמנה',ly:'מבצע 2026 טרם הוכרז',buy:'לקנייה',visit:'לחנות',more2:'עוד',lg:'שפה',sendsub:'מודעה, קישור או מחיר',back:'חזרה',list:'הרשימה שלי',share:'שיתוף האתר עם חבר',stores:'חנויות ומכירות',how:'איך זה עובד',
  f_intro:'הכול נבדק לפני שמופיע.',k_sale:'מחיר מבצע',k_store:'אתר חנות',k_flyer:'מודעה',k_link:'קישור',k_shots:'צילומי מסך',ks_sale:'',ks_store:'',ks_flyer:'',ks_link:'',ks_shots:'',f_files:'תמונות (עד 3)',addp:'שלחו מבצע',s_need:'יש למלא את השדות החסרים.',s_sending:'שולח…',s_ok:'תודה. נבדוק לפני שזה עולה.',s_fail:'השליחה נכשלה. נסו שוב.',s_pdf:'נא לשלוח תמונות או צילומי מסך ולא PDF. ל־PDF שלחו קישור.',s_big:'התמונה גדולה מדי. נסו תמונה קטנה יותר.',addlink:'שלחו',f_vendor:'חנות',f_sefer:'שם הספר',f_price:'מחיר מבצע ($)',f_reg:'מחיר רגיל ($)',f_url:'קישור',f_note:'הערה',f_contact:'יצירת קשר (לא חובה, פרטי)',f_send:'שליחה לבדיקה',
  how1:'המחירים מועתקים מהאתר או מהמודעה של כל חנות, עם התאריך. שום דבר לא מופיע עד שנבדק.',how2:'מחירים משתנים. בדקו בקופה. האתר אינו של אף חנות.',foot:'הי תבת תשפ״ז · יום שלישי, 15 בדצמבר 2026',
  all:'כל הקטגוריות',sets:'סטים וחבילות',day:'יום',auto:'אוטו',night:'לילה',n:(n,d)=>`${n} ספרים`,
- add:'הוסיפו לרשימה',on:'ברשימה',closed:'המכירה נסגרה',closedref:'המכירה נסגרה. להשוואה בלבד.',lowof:n=>'הזול מבין '+n,one:'חנות אחת',pervol:'לכרך',perset:'לסט',low:'הזול ביותר',lowall:'הזול ביותר לכולם',notat:'לא מופיע ב: ',photo:'תמונה: ',off:p=>p+'% הנחה',
+ add:'הוסיפו לרשימה',on:'ברשימה',closed:'המכירה נסגרה',soon:d=>'מתחיל '+d,closedref:'המכירה נסגרה. להשוואה בלבד.',lowof:n=>'הזול מבין '+n,one:'חנות אחת',pervol:'לכרך',perset:'לסט',low:'הזול ביותר',lowall:'הזול ביותר לכולם',notat:'לא מופיע ב: ',photo:'תמונה: ',off:p=>p+'% הנחה',
  dropped:'המחיר ירד',was:(p,d)=>`היה ${p} ב־${d}`,pickup:'איסוף: ',empty:q=>`אין עדיין מחיר ל“${q}”.<br><a href="#submit" data-open="1">ראיתם מבצע? שלחו אותו.</a>`,more:'מוצגים 40. הקלידו כדי לצמצם.',
  lt:'הרשימה שלי',tot:'לפני משלוח ומס.',combined:'סכום כולל',cheap:'המחיר הכי משתלם לרשימה',allbest:'הכול במחיר הנמוך ביותר.',lowtip:(a,b)=>`בחירת המחיר הנמוך לכל ספר תסתכם ב־${a}, חיסכון של ${b}.`,
  copy:'העתקת הרשימה',clear:'ניקוי',close:'סגירה',emptyl:'הרשימה ריקה.',copied:'הועתק',pic:'שיתוף כתמונה',
@@ -31,13 +31,17 @@ const norm=s=>(s||'').toLowerCase().replace(/[\u0591-\u05C7]/g,'').replace(/["'�
 const ALIAS={'תניא':'tanya','chitas':'chumash tehillim tanya','chumash':'חומש','mishna':'mishnayos','mishnah':'mishnayos','hayom yom':'היום יום','likutei':'likkutei','likutei sichos':'likkutei','ramabam':'rambam','shulchan oruch':'shulchan aruch','sichos kodesh':'sichos kodesh'};
 const money=n=>'$'+(Number.isInteger(n)?n:n.toFixed(2));const r2=n=>Math.round(n*100)/100;
 const dayN=iso=>Math.ceil((new Date(iso)-new Date())/864e5);
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const dstr=iso=>{const dt=new Date(iso);return lang==='he'?dt.getDate()+'.'+(dt.getMonth()+1):MON[dt.getMonth()]+' '+dt.getDate()};
 const vmap=()=>Object.fromEntries(D.vendors.map(v=>[v.id,v]));
 let cart=JSON.parse(localStorage.hf_cart||'[]');
 if(P.get('cart'))cart=P.get('cart').split(',').map(id=>({id,qty:1,vendor:null}));
 const save=()=>localStorage.hf_cart=JSON.stringify(cart);
-const isClosed=o=>(D.vendors.find(v=>v.id===o.vendor)||{}).closed;
+const isClosed=o=>{const v=D.vendors.find(v=>v.id===o.vendor)||{};return v.closed||(v.closes&&dayN(v.closes)<0)};
+const isUpc=o=>{const v=(D.vendors.find(v=>v.id===o.vendor)||{});return v.event&&dayN(v.event)>0};
+const upcTag=o=>isUpc(o)?`<span class="tag g">${T().soon(dstr((D.vendors.find(v=>v.id===o.vendor)||{}).event))}</span>`:'';
 const isUnc=o=>(D.vendors.find(v=>v.id===o.vendor)||{}).unconfirmed;
-const offersOf=id=>D.offers.filter(o=>o.sefer===id&&!isClosed(o)&&!isUnc(o)).sort((a,b)=>a.price-b.price);
+const offersOf=id=>D.offers.filter(o=>o.sefer===id&&!isClosed(o)&&!isUnc(o)).sort((a,b)=>(isUpc(a)-isUpc(b))||a.price-b.price);
 const showOf=id=>D.offers.filter(o=>o.sefer===id).sort((a,b)=>(isClosed(a)-isClosed(b))||a.price-b.price);
 const isSet=s=>D.offers.some(o=>o.sefer===s.id&&o.unit==='set')||/\bset\b|\d+[- ]volumes?\b|\d+ vol set|\(\d+ volumes\)/i.test(s.en);
 const unit=o=>o.unit==='vol'?' / '+T().pervol.replace('per ',''):o.unit==='set'?' / '+T().perset.replace('per ',''):'';
@@ -53,10 +57,10 @@ const isStale=o=>(D.vendors.find(v=>v.id===o.vendor)||{}).stale;
 const staleTag=o=>isStale(o)?`<span class="tag g">${T().ly}</span>`:'';
 const uncTag=o=>isUnc(o)?`<span class="tag g">${T().conf}</span>`:'';
 const dropTag=o=>o.prev&&o.prev.price>o.price?`<span class="drop">${T().dropped}</span>`:'';
-function bdg(o,i){const x=o[i];if(isClosed(x)||isUnc(x))return '';o=o.filter(y=>!isClosed(y)&&!isUnc(y));i=o.indexOf(x);if(o.length<2)return '';return i===0?`<span class="tag">${T().low}</span>`:''}
+function bdg(o,i){const x=o[i];if(isClosed(x)||isUnc(x)||isUpc(x))return '';o=o.filter(y=>!isClosed(y)&&!isUnc(y)&&!isUpc(y));i=o.indexOf(x);if(o.length<2)return '';return i===0?`<span class="tag">${T().low}</span>`:''}
 function card(s){const o=showOf(s.id);const vm=vmap();const live=offersOf(s.id);const best=live[0];const unc=o.filter(isUnc);const have=new Set(o.map(x=>x.vendor));
- const sum=best?`<div class="pr"><b>${money(best.price)}</b><small>${unitS(best)||(live.length>1?T().lowof(live.length):T().one)}</small></div>`:(unc.length?`<div class="pr"><b class="mutp">${money(Math.min(...unc.map(x=>x.price)))}</b><small>${T().conf}</small></div>`:`<div class="pr"><small>${T().closed}</small></div>`);
- const rows=o.map((x,i)=>{const pct=x.regular?Math.round((1-x.price/x.regular)*100):0;const v=vm[x.vendor];const cl=isClosed(x);return `<div class="off ${cl?'closedrow':''} ${x===best&&live.length>1?'best':''}"><div class="sn">${esc(v.name)}${bdg(o,i)}${closedTag(x)}${uncTag(x)}${staleTag(x)}${dropTag(x)}</div><div class="op">${x.regular?`<s>${money(x.regular)}</s>`:''}<b>${money(x.price)}</b><small>${unit(x)}</small></div>${!cl&&x.url?`<a class="buy" href="${x.url}" target="_blank" rel="noopener">${T().buy}</a>`:'<span></span>'}</div>`}).join('');
+ const sum=best?`<div class="pr"><b>${money(best.price)}</b><small>${unitS(best)||(live.length>1?T().lowof(live.length):T().one)}</small>${upcTag(best)}</div>`:(unc.length?`<div class="pr"><b class="mutp">${money(Math.min(...unc.map(x=>x.price)))}</b><small>${T().conf}</small></div>`:`<div class="pr"><small>${T().closed}</small></div>`);
+ const rows=o.map((x,i)=>{const pct=x.regular?Math.round((1-x.price/x.regular)*100):0;const v=vm[x.vendor];const cl=isClosed(x);return `<div class="off ${cl?'closedrow':''} ${x===best&&live.length>1?'best':''}"><div class="sn">${esc(v.name)}${bdg(o,i)}${closedTag(x)}${uncTag(x)}${staleTag(x)}${upcTag(x)}${dropTag(x)}</div><div class="op">${x.regular?`<s>${money(x.regular)}</s>`:''}<b>${money(x.price)}</b><small>${unit(x)}</small></div>${!cl&&x.url?`<a class="buy" href="${x.url}" target="_blank" rel="noopener">${/^https?:\/\/[^/]+\/?$/.test(x.url)?T().visit:T().buy}</a>`:'<span></span>'}</div>`}).join('');
  const moreRows=o.map(x=>{const v=vm[x.vendor];const pct=x.regular?Math.round((1-x.price/x.regular)*100):0;return `<div class="mrow"><b>${esc(v.name)}</b>${pct?` · ${T().off(pct)}`:''}<div class="nt">${x.note?esc(x.note)+' · ':''}${x.srcLabel?esc(x.srcLabel)+', ':''}${x.asOf}${x.prev&&x.prev.price>x.price?' · '+T().was(money(x.prev.price),x.prev.date):''}</div>${v.pickup?`<div class="pk">${T().pickup}${esc(v.pickup)}</div>`:''}</div>`}).join('');
  const none=D.vendors.filter(v=>!have.has(v.id)).map(v=>v.name);
  const n2=name2(s);const ci=[...new Set(D.sefarim.map(z=>z.cat))].indexOf(s.cat);
@@ -66,7 +70,11 @@ function render(){
   const toks=norm(q).split(' ').filter(Boolean);
   let rows=D.sefarim.filter(s=>(cat==='All'||(cat==='__sets'?isSet(s):s.cat===cat))&&showOf(s.id).length);
   if(toks.length){const ex=toks.map(t=>t+' '+(ALIAS[t]||''));rows=rows.filter(s=>{const h=norm(s.he+' '+s.en+' '+(s.alt||''));return toks.every((t,i)=>ex[i].split(' ').filter(Boolean).some(x=>h.includes(x)))})}
-  if(!toks.length)rows.sort((a,b)=>((offersOf(a.id).length?0:1)-(offersOf(b.id).length?0:1))||a.en.localeCompare(b.en));
+  const bestOf=id=>{const l=offersOf(id);return l.length?l[0].price:null};
+  rows.sort((a,b)=>{const pa=bestOf(a.id),pb=bestOf(b.id);
+    if((pa===null)!==(pb===null))return pa===null?1:-1;
+    if(pa!==null&&pa!==pb)return pa-pb;
+    return (a.en||a.he).localeCompare(b.en||b.he)});
   $('#meta').textContent=T().n(rows.length,D.updated);
   const shown=rows.slice(0,40);const pin=P.get('show')&&D.sefarim.find(s=>s.id===P.get('show'))&&!shown.some(s=>s.id===P.get('show'))?D.sefarim.find(s=>s.id===P.get('show')):null;
   $('#results').innerHTML=rows.length||pin?(pin?card(pin):'')+shown.map(card).join('')+(rows.length>40?`<p class="empty">${T().more}</p>`:''):`<p class="empty">${T().empty(esc(q))}</p>`;
@@ -114,7 +122,7 @@ function pictureView(t,sf,vm){const c=drawPicture(t,sf,vm);const url=c.toDataURL
  $('#sheetin').innerHTML=`<h2>${L.pt}</h2><img class="pimg" alt="" src="${url}"><div class="links"><button class="best" style="margin:0" id="psh">${L.psave}</button></div><div class="links"><button class="lnk" id="pback">${L.pclose}</button></div>`;
  $('#pback').onclick=sheet;
  $('#psh').onclick=()=>c.toBlob(async b=>{const f=new File([b],'hei-teves-list.png',{type:'image/png'});try{if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:L.ptitle});return}}catch(e){if(e&&e.name==='AbortError')return}const a=document.createElement('a');a.href=url;a.download='hei-teves-list.png';a.click()})}
-function vendors(){const L=T();$('#vendors').innerHTML=D.vendors.map(v=>{const cd=v.closes?L.closesin(dayN(v.closes)):v.event&&dayN(v.event)>=0?L.evin(dayN(v.event)):'';return `<div class="v"><b>${v.url?`<a href="${v.url}" target="_blank" rel="noopener">${esc(v.name)}</a>`:esc(v.name)}</b><span class="vs ${v.status==='live'||v.status==='listed'?'live':v.status==='closed'?'closed':v.status==='dated'?'dated':''}">${L.sd[v.status]}</span><div class="nt">${[v.type,v.area].filter(Boolean).join(' · ')}</div>${cd?`<div class="cd">${cd}</div>`:''}<details class="more"><summary>${L.more2}</summary><div class="muted">${v.when}</div>${v.pickup?`<div class="pk">${L.pickup}${esc(v.pickup)}</div>`:''}</details></div>`}).join('')}
+function vendors(){const L=T();$('#vendors').innerHTML=D.vendors.map(v=>{const cd=v.event&&dayN(v.event)>=0?L.evin(dayN(v.event)):v.closes?L.closesin(dayN(v.closes)):'';return `<div class="v"><b>${v.url?`<a href="${v.url}" target="_blank" rel="noopener">${esc(v.name)}</a>`:esc(v.name)}</b><span class="vs ${v.status==='live'||v.status==='listed'?'live':v.status==='closed'?'closed':v.status==='dated'?'dated':''}">${L.sd[v.status]}</span><div class="nt">${[v.type,v.area].filter(Boolean).join(' · ')}</div>${cd?`<div class="cd">${cd}</div>`:''}<details class="more"><summary>${L.more2}</summary><div class="muted">${v.when}</div>${v.pickup?`<div class="pk">${L.pickup}${esc(v.pickup)}</div>`:''}</details></div>`}).join('')}
 function chips(){const L=T();const cs=['All',...new Set(D.sefarim.map(s=>s.cat))];$('#cat').innerHTML=cs.map(c=>`<option ${c===cat?'selected':''} value="${c}">${c==='All'?L.all:catName(c)}</option>`).join('')+`<option value="__sets" ${cat==='__sets'?'selected':''}>${L.sets}</option>`;$('#cat').onchange=e=>{cat=e.target.value;render()}}
 function applyLang(){const L=T();document.documentElement.lang=lang;document.documentElement.dir=lang==='he'?'rtl':'ltr';
  document.querySelectorAll('[data-i18n]').forEach(e=>{const k=e.dataset.i18n;if(L[k]!==undefined)e.innerHTML=L[k]});
